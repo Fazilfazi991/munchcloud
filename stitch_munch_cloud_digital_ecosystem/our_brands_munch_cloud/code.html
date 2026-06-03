@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Brands - Munch Cloud</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#5f3f3a",
+                      "on-tertiary-fixed-variant": "#474646",
+                      "on-secondary-fixed": "#251a00",
+                      "surface-variant": "#e8e2d7",
+                      "primary": "#bc0006",
+                      "surface-container": "#f4ede2",
+                      "secondary-container": "#fdcb4f",
+                      "surface-container-low": "#faf3e8",
+                      "primary-container": "#e90b0e",
+                      "inverse-primary": "#ffb4a9",
+                      "outline": "#946e69",
+                      "inverse-on-surface": "#f7f0e5",
+                      "on-primary-fixed": "#410001",
+                      "primary-fixed-dim": "#ffb4a9",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "on-tertiary-container": "#f7feff",
+                      "surface": "#fff8ef",
+                      "outline-variant": "#e9bcb6",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#1e1b15",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#5d5c5b",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#fff8ef",
+                      "on-primary-container": "#fffbff",
+                      "surface-container-high": "#eee7dd",
+                      "surface-dim": "#e0d9cf",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#333029",
+                      "background": "#fff8ef",
+                      "on-secondary-container": "#725500",
+                      "error": "#ba1a1a",
+                      "secondary": "#785a00",
+                      "surface-tint": "#c00006",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#ffdad5",
+                      "tertiary-fixed": "#e5e2e1",
+                      "on-secondary-fixed-variant": "#5b4300",
+                      "secondary-fixed": "#ffdf9b",
+                      "on-surface": "#1e1b15",
+                      "surface-container-highest": "#e8e2d7",
+                      "tertiary-container": "#757474",
+                      "on-primary-fixed-variant": "#930003",
+                      "secondary-fixed-dim": "#f1c045"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "gutter": "24px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "xxl": "80px",
+                      "sm": "8px",
+                      "xl": "40px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": ["Sora"],
+                      "body-md": ["DM Sans"],
+                      "body-lg": ["DM Sans"],
+                      "headline-lg": ["Sora"],
+                      "caption": ["DM Sans"],
+                      "display-lg": ["Sora"],
+                      "label-bold": ["DM Sans"],
+                      "headline-md": ["Sora"]
+              },
+              "fontSize": {
+                      "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                      "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                      "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+              }
+            }
+          }
+        }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+        }
+        .soft-shadow {
+            box-shadow: 0px 10px 30px rgba(21, 21, 21, 0.05);
+        }
+        .hover-shadow:hover {
+            box-shadow: 0px 15px 40px rgba(245, 27, 23, 0.12);
+            transform: translateY(-4px);
+        }
+        .card-radius {
+            border-radius: 24px;
+        }
+    </style>
+</head>
+<body class="bg-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl shadow-sm bg-transparent">
+<div class="flex justify-between items-center px-lg py-md max-w-container-max mx-auto w-full">
+<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed-dim uppercase tracking-tighter">
+                Munch Cloud
+            </div>
+<!-- Desktop Nav -->
+<ul class="hidden md:flex gap-lg items-center font-body-md text-body-md">
+<li><a class="text-primary font-bold border-b-2 border-primary pb-1 hover:opacity-80 transition-opacity" href="#">Brands</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">About Us</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">Insights</a></li>
+<li><a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80" href="#">Contact</a></li>
+</ul>
+<div class="flex items-center gap-md">
+<button class="hidden md:block text-on-surface-variant font-label-bold hover:text-primary transition-colors">
+                    EN/AR
+                </button>
+<button class="bg-primary text-on-primary font-label-bold px-lg py-sm rounded-full hover:opacity-80 transition-opacity Active: scale-95 duration-200 transition-transform">
+                    Order Now
+                </button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[100px]">
+<!-- Hero Section -->
+<section class="max-w-container-max mx-auto px-lg md:px-xxl py-xl md:py-xxl text-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-md">
+                A World of Flavour Under One Roof
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-xl">
+                Explore Munch Cloud’s growing family of chef-crafted culinary concepts. From comforting classics to bold new tastes.
+            </p>
+<!-- Filters -->
+<div class="flex flex-wrap justify-center gap-sm mb-xxl">
+<button class="bg-primary text-on-primary font-label-bold px-md py-sm rounded-full transition-all">All</button>
+<button class="bg-surface-container-high text-on-surface font-label-bold px-md py-sm rounded-full hover:bg-surface-variant transition-all">Chicken</button>
+<button class="bg-surface-container-high text-on-surface font-label-bold px-md py-sm rounded-full hover:bg-surface-variant transition-all">Burgers</button>
+<button class="bg-surface-container-high text-on-surface font-label-bold px-md py-sm rounded-full hover:bg-surface-variant transition-all">Italian</button>
+<button class="bg-surface-container-high text-on-surface font-label-bold px-md py-sm rounded-full hover:bg-surface-variant transition-all">Asian</button>
+<button class="bg-surface-container-high text-on-surface font-label-bold px-md py-sm rounded-full hover:bg-surface-variant transition-all">Sandwiches</button>
+<button class="bg-surface-container-high text-on-surface font-label-bold px-md py-sm rounded-full hover:bg-surface-variant transition-all">Desserts</button>
+</div>
+<!-- Bento Grid of Brands -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg text-left">
+<!-- Card 1: Mr. Cluck's -->
+<article class="bg-surface-container-lowest card-radius overflow-hidden soft-shadow hover-shadow transition-all duration-300 flex flex-col">
+<div class="h-48 w-full bg-surface-container relative">
+<img alt="Mr. Cluck's Crispy Chicken" class="w-full h-full object-cover" data-alt="A high-quality, vibrant food photography shot of a perfectly crispy, golden-brown fried chicken sandwich on a toasted brioche bun. The sandwich is loaded with fresh lettuce, pickles, and a creamy signature sauce, dripping slightly. The scene is lit with bright, high-key studio lighting against a clean, warm cream background, highlighting the crunchy texture of the chicken. The composition is mouth-watering and appetizing, fitting a premium, high-energy modern food-tech aesthetic with subtle red brand accents subtly implied in the environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy1UfRPkdvJ27sKsW02LLIUxWK-pe5bfvK-s3sd7uLQIRfX_qi22Ll0wZMpibCRNQHb3j1wbUPIlsXdjzAOV1YDUfr0f163VW837Nk3t6kYp6XocQI1l5iCn5w_FyHyFKixFPtAZFxqNoUKFgfcLdQRwwxF818prYMYv41oByfKCbSeX8wSHqY6KLvrJt-ISKGDJgfrtFkWnRepGWpkPfXdz-oxbYJJFsioCJoUljK5U1gLw1Q3mFTX2szM4PJ3dky3okvz1K26mw"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest px-sm py-xs rounded-lg shadow-sm">
+<span class="font-caption text-caption text-secondary">Chicken</span>
+</div>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Mr. Cluck’s</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg flex-grow">
+                            Crispy, golden, and undeniably crave-able fried chicken perfection.
+                        </p>
+<div class="flex gap-sm mt-auto">
+<button class="flex-1 border-2 border-primary text-primary font-label-bold py-sm rounded-full hover:bg-primary-fixed transition-colors">View Brand</button>
+<button class="flex-1 bg-primary text-on-primary font-label-bold py-sm rounded-full hover:bg-primary-container transition-colors">Order Now</button>
+</div>
+</div>
+</article>
+<!-- Card 2: Farfalle -->
+<article class="bg-surface-container-lowest card-radius overflow-hidden soft-shadow hover-shadow transition-all duration-300 flex flex-col">
+<div class="h-48 w-full bg-surface-container relative">
+<img alt="Farfalle Italian Pasta" class="w-full h-full object-cover" data-alt="An exquisite overhead shot of a steaming bowl of fresh farfalle pasta tossed in a rich, vibrant red marinara sauce, garnished with fresh basil leaves and a dusting of parmesan cheese. The bowl rests on a pristine, minimalist white surface, creating a sophisticated and clean aesthetic. Soft, natural light cascades across the dish, highlighting the glossy sauce and perfectly cooked pasta. The mood is upscale yet accessible, perfectly aligning with a modern, high-end culinary concept in a bright, warm-toned food-tech design system." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBH6AuHCZFfw-4Sh1DlD_PKh1fmPXHoL73Ev-J5w-pypwPg9z1cv2ifPVba6hMic_RC-s-eKCQR_g5wtXGKzWDiDAEsQFvO2RdAk3Lm0QWwR1U8tcTRfLJHEWh8y6Xw67lS6xax1HIHdP7ZQ-oYtxj37KwCAtKYCc8__UZw0Q0GxOZdME-CV9ObjoCwebZmc2IMuEj0xhaQupY-zzhvxprdVpIPtnD4roWXaJlYVt0Xnb30f3n0mY-jcM3fdYthxhPHjkZvCGKn7K8"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest px-sm py-xs rounded-lg shadow-sm">
+<span class="font-caption text-caption text-secondary">Italian</span>
+</div>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Farfalle</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg flex-grow">
+                            Authentic Italian comfort food, crafted with premium ingredients and passion.
+                        </p>
+<div class="flex gap-sm mt-auto">
+<button class="flex-1 border-2 border-primary text-primary font-label-bold py-sm rounded-full hover:bg-primary-fixed transition-colors">View Brand</button>
+<button class="flex-1 bg-primary text-on-primary font-label-bold py-sm rounded-full hover:bg-primary-container transition-colors">Order Now</button>
+</div>
+</div>
+</article>
+<!-- Card 3: Subculture -->
+<article class="bg-surface-container-lowest card-radius overflow-hidden soft-shadow hover-shadow transition-all duration-300 flex flex-col">
+<div class="h-48 w-full bg-surface-container relative">
+<img alt="Subculture Burgers" class="w-full h-full object-cover" data-alt="A striking close-up of a towering, gourmet smash burger featuring double beef patties, melting bright yellow American cheese, caramelized onions, and a robust secret sauce on a toasted potato bun. The burger stands proud on a clean, warm cream backdrop, illuminated by high-impact, focused studio lighting that makes the juicy textures pop. The vibrant red accent of a rogue slice of tomato peeks out, tying into the primary brand colors. The overall aesthetic is bold, modern, and highly appetizing." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTKqK0QyPn6LYRL40TUpX7HI6e1fWCzmWc4ZRpjU2lRg4SxNmIdt1whnWzej-U4nyyJh-7wJCiF0DCKRb547XijyxrBIvVLG2PUHhYAXjwt_JiCOx2F7WF2gI_DVnuK6yuGz5pJhGm6PratQgGv-lIcoSnRkNqMNYzEOzqHj4QKE7iKrTIAZwiwey_dd6D3YInZBGDGYBb9qp9YCr44sgC3c_fMzCQF644bwG2MdKVd6OElPEoZgYeD7X35vj8YBgK3tmeHbmDJl8"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest px-sm py-xs rounded-lg shadow-sm">
+<span class="font-caption text-caption text-secondary">Burgers</span>
+</div>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Subculture</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg flex-grow">
+                            Smash burgers that defy convention, loaded with bold flavors and attitude.
+                        </p>
+<div class="flex gap-sm mt-auto">
+<button class="flex-1 border-2 border-primary text-primary font-label-bold py-sm rounded-full hover:bg-primary-fixed transition-colors">View Brand</button>
+<button class="flex-1 bg-primary text-on-primary font-label-bold py-sm rounded-full hover:bg-primary-container transition-colors">Order Now</button>
+</div>
+</div>
+</article>
+<!-- Card 4: Hanoi -->
+<article class="bg-surface-container-lowest card-radius overflow-hidden soft-shadow hover-shadow transition-all duration-300 flex flex-col">
+<div class="h-48 w-full bg-surface-container relative">
+<img alt="Hanoi Asian Fusion" class="w-full h-full object-cover" data-alt="A beautiful, vibrant flat-lay shot of an Asian fusion noodle dish, steaming in a sleek, minimalist dark ceramic bowl. The noodles are topped with thinly sliced seared beef, fresh green scallions, fiery red chili slices, and a perfectly soft-boiled egg with a jammy yolk. The scene is bright and airy, set against a pristine, warm cream surface, emphasizing clean lines and high-quality ingredients. The sharp contrast of the red chilies against the neutral background echoes a modern, premium food-tech design language." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2gQZ7_wV8Uyr3PUMchCQ7xkn7VIGOqqdFPO-34G2FpJ7TQmzUnGk-VFcuYxcxP8XDVe_tHXE-D5DEaGiKbCuBVmkJ-dJl0bGWyt9uHCGdCQY7UNelazIPUGEO9UWcRGmBgpYUA_HP_kHHDNTXbJEwIV3-JXmuFOD4ys3Bpj1HiGdZwIX5R7VAyNlUJXAaJIx4z4SYD7a-TGSxOcUMi9OctL7SlIB_48trSb2yXyOsRnUWTr8_5dFoCyzsvIKsEL0DpghLwwBE7tA"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest px-sm py-xs rounded-lg shadow-sm">
+<span class="font-caption text-caption text-secondary">Asian</span>
+</div>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Hanoi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg flex-grow">
+                            Vibrant, aromatic, and fresh street-style Asian cuisine delivered to your door.
+                        </p>
+<div class="flex gap-sm mt-auto">
+<button class="flex-1 border-2 border-primary text-primary font-label-bold py-sm rounded-full hover:bg-primary-fixed transition-colors">View Brand</button>
+<button class="flex-1 bg-primary text-on-primary font-label-bold py-sm rounded-full hover:bg-primary-container transition-colors">Order Now</button>
+</div>
+</div>
+</article>
+<!-- Card 5: Granary -->
+<article class="bg-surface-container-lowest card-radius overflow-hidden soft-shadow hover-shadow transition-all duration-300 flex flex-col">
+<div class="h-48 w-full bg-surface-container relative">
+<img alt="Granary Artisan Sandwiches" class="w-full h-full object-cover" data-alt="A rustic yet highly refined close-up of an artisan sandwich constructed on thick-cut, crusty sourdough bread. The sandwich is generously stacked with premium sliced meats, fresh crisp greens, and a vibrant layer of roasted red peppers. The lighting is bright and directional, casting soft, elegant shadows on a pristine, minimalist warm cream backdrop. The image conveys a sense of high-end bakery craftsmanship combined with modern, clean presentation, perfectly suited for a premium food delivery platform." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDrUXBIyQzjVrhdhA1fl3yCXlNe3I4VeDQDRPoAaCPb8Ud5iaFa3B2SnZj8Kb29K-cYByuap2c2U4xpK4x9UVyuUxB2jLBOJvJ-ml42oltjbFrbuo4AZU8kqR2O9L4ZGld0Jt9I0vn05HuMeccBOyG5QaYSjn8xe6Ej2qz3MOFjkmR60Yo_zU6zsVE6IY0o7lvNf_AuOZBNT7MaEFjBRtaQkhlWv7-4Dm5lyvLrOmA0Yf0IXr6NztefAvK5uRCW2ipuRDYk25uGS8"/>
+<div class="absolute top-sm right-sm bg-surface-container-lowest px-sm py-xs rounded-lg shadow-sm">
+<span class="font-caption text-caption text-secondary">Sandwiches</span>
+</div>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs">Granary</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg flex-grow">
+                            Artisanal sandwiches built on fresh-baked bread with premium deli cuts.
+                        </p>
+<div class="flex gap-sm mt-auto">
+<button class="flex-1 border-2 border-primary text-primary font-label-bold py-sm rounded-full hover:bg-primary-fixed transition-colors">View Brand</button>
+<button class="flex-1 bg-primary text-on-primary font-label-bold py-sm rounded-full hover:bg-primary-container transition-colors">Order Now</button>
+</div>
+</div>
+</article>
+<!-- Card 6: Mister Caker (Coming Soon) -->
+<article class="bg-surface-container-lowest card-radius overflow-hidden soft-shadow hover-shadow transition-all duration-300 flex flex-col opacity-90 relative">
+<div class="h-48 w-full bg-surface-container relative">
+<img alt="Mister Caker Desserts" class="w-full h-full object-cover grayscale opacity-60" data-alt="A stylish, slightly desaturated image of a decadent slice of layered chocolate cake resting on an elegant modern dessert plate. The scene is bathed in soft, bright, diffused light against a clean, warm cream background. Because this concept is 'Coming Soon', the styling is slightly muted and mysterious, yet incredibly appetizing. The minimalist setting highlights the rich textures of the frosting and the precision of the layers, embodying a sophisticated, high-end pastry concept within a modern app ecosystem." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJtGvLcVvTtOBvPjcnzPLjvb_Bsjo6n3z5nFcB4KYq0aA9JdGCFdyV6kjKRBChYE0KfCZmLbSi1ErrALot6AtiPHEl22gILAB_IMWeDXxpjc_QcRc5-rS9fV-n2YIHf7Zo9W3RqTtsWoSVtFlP25rHitQN53IGZBZBJtW-ANEqJSmh_ECrHamVeJ_pCgtot-UE517zEaDFBPILPmXDa-2wyhnFs5MCcszjjizDi2KI0XU6LX_mnb1SjglvIRDeg2dg66vkRPbaYHo"/>
+<div class="absolute inset-0 bg-surface/40 backdrop-blur-[2px] flex items-center justify-center">
+<span class="bg-surface-container-lowest text-primary font-label-bold px-md py-sm rounded-full shadow-sm uppercase tracking-wider">Coming Soon</span>
+</div>
+<div class="absolute top-sm right-sm bg-surface-container-lowest px-sm py-xs rounded-lg shadow-sm z-10">
+<span class="font-caption text-caption text-secondary">Desserts</span>
+</div>
+</div>
+<div class="p-lg flex flex-col flex-grow">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-xs text-on-surface/50">Mister Caker</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg flex-grow">
+                            Decadent desserts and sweet treats to perfectly end your meal.
+                        </p>
+<div class="flex gap-sm mt-auto">
+<button class="flex-1 border-2 border-outline-variant text-outline font-label-bold py-sm rounded-full cursor-not-allowed" disabled="">View Brand</button>
+<button class="flex-1 bg-surface-variant text-on-surface-variant font-label-bold py-sm rounded-full cursor-not-allowed" disabled="">Order Now</button>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Bottom CTA -->
+<section class="max-w-3xl mx-auto px-lg mb-xxl text-center bg-surface-container-low card-radius p-xl soft-shadow border border-surface-variant">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-sm">Not sure what to order?</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Let us help you discover your next favorite meal.</p>
+<button class="bg-primary text-on-primary font-label-bold px-xl py-md rounded-full hover:bg-primary-container transition-colors shadow-sm inline-flex items-center gap-sm">
+<span>Find Your Craving</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">arrow_forward</span>
+</button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full rounded-t-[40px] mt-xxl flat no shadows grid grid-cols-1 md:grid-cols-4 gap-xl px-xxl py-xl max-w-container-max mx-auto">
+<div class="flex flex-col gap-md">
+<div class="font-display-lg text-display-lg text-primary">Munch Cloud</div>
+<p class="font-body-md text-body-md text-cream-warm/70 hover:text-white">© 2024 Munch Cloud Culinary Concepts. All rights reserved.</p>
+</div>
+<div class="flex flex-col gap-sm font-body-md text-body-md">
+<h4 class="text-white font-bold mb-xs">Company</h4>
+<a class="text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors focus-within:ring-2 focus-within:ring-primary" href="#">Brand Story</a>
+<a class="text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors focus-within:ring-2 focus-within:ring-primary" href="#">Our Concepts</a>
+</div>
+<div class="flex flex-col gap-sm font-body-md text-body-md">
+<h4 class="text-white font-bold mb-xs">Partnerships</h4>
+<a class="text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors focus-within:ring-2 focus-within:ring-primary" href="#">Tech Solutions</a>
+<a class="text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors focus-within:ring-2 focus-within:ring-primary" href="#">Partner With Us</a>
+</div>
+<div class="flex flex-col gap-sm font-body-md text-body-md">
+<h4 class="text-white font-bold mb-xs">Connect</h4>
+<a class="text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors focus-within:ring-2 focus-within:ring-primary" href="#">Insights Blog</a>
+<a class="text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors focus-within:ring-2 focus-within:ring-primary" href="#">Contact Support</a>
+</div>
+</footer>
+</body></html>

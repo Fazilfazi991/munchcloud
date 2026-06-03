@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Munch Cloud - About Us</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#5f3f3a",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-secondary-fixed": "#251a00",
+                        "surface-variant": "#e8e2d7",
+                        "primary": "#bc0006",
+                        "surface-container": "#f4ede2",
+                        "secondary-container": "#fdcb4f",
+                        "surface-container-low": "#faf3e8",
+                        "primary-container": "#e90b0e",
+                        "inverse-primary": "#ffb4a9",
+                        "outline": "#946e69",
+                        "inverse-on-surface": "#f7f0e5",
+                        "on-primary-fixed": "#410001",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "on-tertiary-container": "#f7feff",
+                        "surface": "#fff8ef",
+                        "outline-variant": "#e9bcb6",
+                        "on-secondary": "#ffffff",
+                        "on-background": "#1e1b15",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5d5c5b",
+                        "on-error-container": "#93000a",
+                        "surface-bright": "#fff8ef",
+                        "on-primary-container": "#fffbff",
+                        "surface-container-high": "#eee7dd",
+                        "surface-dim": "#e0d9cf",
+                        "error-container": "#ffdad6",
+                        "inverse-surface": "#333029",
+                        "background": "#fff8ef",
+                        "on-secondary-container": "#725500",
+                        "error": "#ba1a1a",
+                        "secondary": "#785a00",
+                        "surface-tint": "#c00006",
+                        "surface-container-lowest": "#ffffff",
+                        "primary-fixed": "#ffdad5",
+                        "tertiary-fixed": "#e5e2e1",
+                        "on-secondary-fixed-variant": "#5b4300",
+                        "secondary-fixed": "#ffdf9b",
+                        "on-surface": "#1e1b15",
+                        "surface-container-highest": "#e8e2d7",
+                        "tertiary-container": "#757474",
+                        "on-primary-fixed-variant": "#930003",
+                        "secondary-fixed-dim": "#f1c045"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1.5rem",
+                        "3xl": "2.5rem"
+                    },
+                    "spacing": {
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "xs": "4px",
+                        "md": "16px",
+                        "xxl": "80px",
+                        "sm": "8px",
+                        "xl": "40px",
+                        "container-max": "1280px",
+                        "section-py": "120px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Sora"],
+                        "body-md": ["DM Sans"],
+                        "body-lg": ["DM Sans"],
+                        "headline-lg": ["Sora"],
+                        "caption": ["DM Sans"],
+                        "display-lg": ["Sora"],
+                        "label-bold": ["DM Sans"],
+                        "headline-md": ["Sora"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["36px", {"lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "700"}],
+                        "caption": ["12px", {"lineHeight": "16px", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800"}],
+                        "label-bold": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+        .glass-nav {
+            background: rgba(255, 248, 239, 0.8);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .soft-shadow {
+            box-shadow: 0px 10px 30px rgba(21, 21, 21, 0.05);
+        }
+        .hover-shadow:hover {
+            box-shadow: 0px 15px 40px rgba(245, 27, 23, 0.12);
+            transform: translateY(-4px);
+        }
+        html { scroll-behavior: smooth; }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md antialiased overflow-x-hidden selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 glass-nav shadow-sm bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl">
+<div class="flex justify-between items-center px-lg py-md max-w-container-max mx-auto w-full">
+<a class="font-display-lg text-display-lg text-primary dark:text-primary-fixed-dim uppercase tracking-tighter" href="#">
+                Munch Cloud
+            </a>
+<div class="hidden md:flex items-center gap-lg">
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Brands</a>
+<a class="font-body-md text-body-md text-primary font-bold border-b-2 border-primary pb-1" href="#">About Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Insights</a>
+<a class="font-body-md text-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-md">
+<button class="font-label-bold text-label-bold text-on-surface-variant hover:opacity-80 transition-opacity uppercase">EN/AR</button>
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-lg py-sm rounded-full hover:opacity-80 transition-opacity uppercase hover:scale-95 duration-200">
+                    Order Now
+                </button>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-[160px] pb-xxl px-lg overflow-hidden min-h-[716px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover opacity-10" data-alt="A sophisticated, high-end commercial kitchen viewed through a hazy, warm light. The stainless steel surfaces gleam under focused spot lighting, creating an atmosphere of intense culinary focus. A subtle red accent light subtly frames the composition, reinforcing the premium, high-energy modern minimalist aesthetic. The overall mood is energetic yet refined, typical of a top-tier multi-brand cloud kitchen operation in Qatar." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgKz8RG-XNH7W21nxWmnsckC3ZMW0cw29I1jeNUCPtHiJzUxbCucmBCGZKW32buMJGNLqI4kIxmHT06EliHXxaxR90XSl4jyA_yONsEu7jJfYpCLlttidltXx9X7tdOS8l8lYwlOp9POceWfl4L8oZ5M4lhc8qYVkfA3nP4Nm3mIdW_QqHeeoPAtiX4TnSlw9jsJuShA7mmCl8Mh0g0UcVGHTvklBpjgBusqJfOa8UxHewEkCBx_ba2hqgzVFD4qRfwj8FOdD5USA"/>
+<div class="absolute inset-0 bg-gradient-to-b from-background via-background/90 to-background"></div>
+</div>
+<div class="max-w-container-max mx-auto w-full relative z-10 grid md:grid-cols-12 gap-xl items-center">
+<div class="md:col-span-8 md:col-start-3 text-center">
+<span class="inline-block font-label-bold text-label-bold text-primary uppercase tracking-widest mb-md bg-primary-fixed/30 px-md py-xs rounded-full">Our Origins</span>
+<h1 class="font-display-lg text-display-lg md:text-[72px] md:leading-[80px] text-on-surface mb-lg tracking-tight">
+                    Born in Qatar. <br/>
+<span class="text-primary">Built for the World.</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-xl">
+                    We are redefining the culinary landscape through technology, premium ingredients, and a passion for extraordinary food delivery experiences.
+                </p>
+<div class="flex flex-col sm:flex-row gap-md justify-center">
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-xl py-md rounded-full hover:shadow-[0px_15px_40px_rgba(245,27,23,0.3)] transition-all duration-300 uppercase tracking-widest">
+                        Explore Brands
+                    </button>
+<button class="border-2 border-primary text-primary font-label-bold text-label-bold px-xl py-md rounded-full hover:bg-primary/5 transition-colors uppercase tracking-widest">
+                        Partner With Us
+                    </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Curved Divider -->
+<div class="w-full overflow-hidden leading-none -mt-1 bg-surface-container-low">
+<svg class="w-full h-[50px] md:h-[100px]" preserveaspectratio="none" viewbox="0 0 1200 120">
+<path class="text-surface-container-highest" d="M0,0 C300,120 900,120 1200,0 L1200,120 L0,120 Z" fill="currentColor"></path>
+</svg>
+</div>
+<!-- The Model Section (Bento Grid) -->
+<section class="py-section-py px-lg bg-surface-container-highest">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-xxl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">The Munch Cloud Model</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">An ecosystem designed for scale, quality, and speed without compromise.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg auto-rows-[300px]">
+<!-- Shared Kitchens -->
+<div class="md:col-span-2 bg-surface rounded-3xl p-xl soft-shadow hover-shadow transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-[48px] text-primary mb-md">kitchen</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Optimized Shared Kitchens</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">State-of-the-art facilities engineered to run multiple distinct culinary concepts simultaneously with zero cross-contamination.</p>
+</div>
+<img alt="Shared Kitchens" class="absolute inset-0 w-full h-full object-cover opacity-10 group-hover:opacity-20 transition-opacity duration-500" data-alt="A sleek, modern commercial kitchen layout viewed from a high angle. Stainless steel prep stations are immaculately clean and organized in a grid. Soft, warm ambient light floods the space, highlighting the pristine white tiled walls and subtle red accents on the equipment handles. The scene communicates hyper-efficiency, hygiene, and a premium culinary environment typical of a top-tier cloud kitchen." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCMzK97fPwfXo_tpGahj221g_0SeNkuRfPSv066thrL1RMP7N2ChrO7mFgP_--8FFbJCss2sgCXSi7weyhaVVHpjtQro3vRER6V-pU8pNPAT_8Nb2dIj5lUr-6VeP9maMn3qH1-t5yN6aaIy-xbxhCXzwlpKJFvQ-QY-weebMo8NnUd3spos6IyqCwi4vx1V9hDBq4bQPCrzlwAMtDxuHI8mVL8IYGryeuOEFUAyI_kMM1oB8nz3o0GCHAmGQh4gRxtHo7RRRhGTA0"/>
+</div>
+<!-- Multi-brand -->
+<div class="bg-surface rounded-3xl p-xl soft-shadow hover-shadow transition-all duration-300 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[48px] text-secondary mb-md">restaurant_menu</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Multi-Brand Synergy</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">From artisan burgers to healthy bowls, managed under one roof for maximum efficiency.</p>
+</div>
+</div>
+<!-- Tech Enabled -->
+<div class="bg-surface rounded-3xl p-xl soft-shadow hover-shadow transition-all duration-300 flex flex-col justify-between">
+<div>
+<span class="material-symbols-outlined text-[48px] text-primary mb-md">insights</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Tech-Enabled Core</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Proprietary routing algorithms and predictive prep software ensure your food arrives hot.</p>
+</div>
+</div>
+<!-- Franchise Expansion -->
+<div class="md:col-span-2 bg-inverse-surface text-on-primary rounded-3xl p-xl soft-shadow hover-shadow transition-all duration-300 flex flex-col justify-between relative overflow-hidden group">
+<div class="relative z-10">
+<span class="material-symbols-outlined text-[48px] text-inverse-primary mb-md">public</span>
+<h3 class="font-headline-md text-headline-md text-on-primary mb-sm">Rapid Franchise Expansion</h3>
+<p class="font-body-md text-body-md text-surface-variant max-w-md">Our plug-and-play operational model allows regional partners to launch proven, high-demand concepts in weeks, not months.</p>
+</div>
+<div class="absolute inset-0 bg-gradient-to-r from-inverse-surface via-inverse-surface/80 to-transparent z-0"></div>
+<img alt="Expansion" class="absolute right-0 top-0 w-1/2 h-full object-cover opacity-30 mix-blend-luminosity group-hover:opacity-50 transition-opacity duration-500" data-alt="An abstract visualization of global expansion in a modern minimalist style. A stylized map is overlaid with glowing red connecting lines radiating outwards from a central point representing Qatar. The background is a deep charcoal black, creating high contrast. Soft, ambient glow around the nodes suggests energy, technological advancement, and seamless rapid growth in the premium food-tech sector." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkJLtbpy8vo0mqaqJ6P6Wrut5kFmb4CboJEEuMozvJfSayRn4sMHf9SjRF4wmF7RLpiv_sTdt1TtMzLl8xpVWPLc-n8O5knm49JdYFB10a8Nte_XHre4UWiEGFQDrTYrIVkyxCG4EqScxTawjUm_Z31AbKhbzuiJtRv6A3rEeZtTYvv-PVcyyh9zdbMIrzRfFJCxifetxk9AQWiBk9bVoDb5iHMDoVFI_JDsOeUg-obaNW6fskBunipuWj3BGVnQJWpJmlQVDhqUg"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Curved Divider -->
+<div class="w-full overflow-hidden leading-none bg-surface-container-highest -mb-1 rotate-180">
+<svg class="w-full h-[50px] md:h-[100px]" preserveaspectratio="none" viewbox="0 0 1200 120">
+<path class="text-background" d="M0,0 C300,120 900,120 1200,0 L1200,120 L0,120 Z" fill="currentColor"></path>
+</svg>
+</div>
+<!-- Story & Founder Section (Asymmetric Layout) -->
+<section class="py-section-py px-lg bg-background">
+<div class="max-w-container-max mx-auto">
+<div class="grid md:grid-cols-12 gap-xxl items-center">
+<div class="md:col-span-5 relative">
+<div class="aspect-[3/4] rounded-3xl overflow-hidden soft-shadow">
+<img alt="Founder Portrait" class="w-full h-full object-cover" data-alt="A professional, editorial-style portrait of a confident chef-turned-entrepreneur standing in a softly blurred, modern test kitchen. The lighting is warm and natural, casting soft shadows that emphasize the premium, high-end culinary aesthetic. The entrepreneur wears a crisp, dark minimalist apron over a white shirt, exuding approachability and expertise. Subtle hints of primary red are visible in the blurred background equipment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkLgcG2qZt5kbfLmEhZjB0fQQK3j1Pd71JmhdyDtJRiD0UrQYuKf1cuT4e3eaNAv5QRv20CUHROLXz4vACeaIymg3l8dRX4w4hdyZMz4tLMOETRH_93TRSQvlL3EqUJlDICwcThmfuLDUKHZyqO80zFBcvZTMvOPRj6p9RApfDhnP58h8mNinL6sFbn0r_CWzJk1WLedtcfzl0zX7Nw1eYuOsvb-nLXWxjyUawUXTjig8bjakx74emsGc7s3g-erbgLrWvoxyVA54"/>
+</div>
+<div class="absolute -bottom-xl -right-lg bg-surface p-lg rounded-2xl soft-shadow max-w-[250px] hidden md:block">
+<span class="material-symbols-outlined text-primary text-[32px] mb-sm">format_quote</span>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"We didn't just want to deliver food; we wanted to deliver an experience worthy of a fine dining table, right to your door."</p>
+<p class="font-label-bold text-label-bold text-on-surface mt-sm">— Chef Founder</p>
+</div>
+</div>
+<div class="md:col-span-6 md:col-start-7">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-lg">The Chef Behind the Cloud</h2>
+<div class="space-y-md font-body-lg text-body-lg text-on-surface-variant">
+<p>
+                            What began as a frustration with the compromises of traditional delivery has evolved into Qatar's most sophisticated culinary tech operation. Our founder, a classically trained chef, realized that the secret to perfect delivery wasn't just in the recipe—it was in the infrastructure.
+                        </p>
+<p>
+                            Munch Cloud was built on the premise that a burger, a salad, or a complex Asian fusion dish should taste exactly as the chef intended the moment you open the box. By controlling the entire stack—from supply chain to custom-built kitchen facilities to the final mile—we eliminate the variables that degrade quality.
+                        </p>
+<p>
+                            Today, we operate a portfolio of distinct, high-performing brands out of state-of-the-art hubs, serving thousands of discerning customers daily while maintaining the soul and precision of an artisan kitchen.
+                        </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section (Glassmorphism Cards) -->
+<section class="py-section-py px-lg bg-inverse-surface relative overflow-hidden">
+<!-- Abstract background elements -->
+<div class="absolute top-0 right-0 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/3"></div>
+<div class="absolute bottom-0 left-0 w-[600px] h-[600px] bg-secondary/10 rounded-full blur-[120px] translate-y-1/3 -translate-x-1/4"></div>
+<div class="max-w-container-max mx-auto relative z-10">
+<div class="text-center mb-xxl">
+<h2 class="font-headline-lg text-headline-lg text-on-primary mb-md">Inside The Cloud</h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl mx-auto">Where culinary art meets operational science.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-md md:h-[600px]">
+<div class="md:col-span-2 md:row-span-2 rounded-3xl overflow-hidden relative group soft-shadow">
+<img alt="Kitchen Staff" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A dynamic, high-energy shot of culinary staff working in a gleaming, modern cloud kitchen. The team is focused, assembling premium dishes with precision. The environment is impeccably clean, featuring bright white lighting and stainless steel surfaces. The atmosphere is fast-paced but highly organized, capturing the essence of a sophisticated, tech-enabled food delivery operation in the Middle East. Warm, appetizing tones dominate the food elements." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAltXDKwvx8LxkG782KVuDn3TEflrfKgw5_OmJRLP9oofZqMyG_Y2_BBgOgNoHM47Uuk1pvW6oRTIRnDuJPY5uwarFcivab2l4zucMnIhzNhDr6k3TrypA5Oxrk-kH6dC4u2MLNDtOjUoefBBbCE3zTQFoVOIMOyQ4Wezbgt85cJMsta1So0h71E32xZgY5Vr4tWXfSEDW82m-kyP71K63k-nCEjx81WRdp-jD7WNylaRtPO9g5C4GXngcQ1pjZCK9SyT3efFY1vZk"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-xl">
+<div class="backdrop-blur-md bg-white/10 p-md rounded-2xl border border-white/20">
+<h3 class="font-headline-md text-headline-md text-white">The Prep Line</h3>
+</div>
+</div>
+</div>
+<div class="md:col-span-2 rounded-3xl overflow-hidden relative group soft-shadow h-[300px] md:h-auto">
+<img alt="Premium Packaging" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, editorial-style photograph of premium food delivery packaging. The sleek, minimalist boxes are neatly stacked, featuring subtle branding and a vibrant red accent strip. They sit on a warm cream-colored surface. The lighting is soft and diffused, highlighting the high-quality, eco-friendly materials of the packaging, emphasizing the brand's commitment to a high-end, unboxing experience for food delivery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA0o2QYP2uGUM0c59vlOxdSX1vIs6T2YoEdo7XPl_65_StUtIW7KV9qgxLTGlTSsUPJnuEZV_lMVETHmDsrrgc2GK5Unta2nfTfpro_v9tcKDsy4eXF0hfbOnieszVpdapthea-rFJ_jfaHCWUVGj64rUyh5EusX2F0Yb9cPUqigjaHYaY4QPAGL9Pj-RY6d93MtsziUp2BZE7aVV-7T_S7rUnNWQfWeXnM-8M-HRrQPPNFvBovQdfcurV_Q6XddXSsiFWVuiWDCqQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-lg">
+<h3 class="font-body-lg text-body-lg text-white font-bold">Engineered Packaging</h3>
+</div>
+</div>
+<div class="rounded-3xl overflow-hidden relative group soft-shadow h-[284px]">
+<img alt="Pickup Station" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A pristine, modern rider pickup station at a cloud kitchen facility. The area features sleek, dark charcoal shelving with glowing digital displays indicating order status. The aesthetic is highly organized, minimalist, and tech-forward. Subtle red LED accent lighting underscores the shelves. The scene conveys speed, efficiency, and a seamless handoff process typical of a premium food-tech ecosystem." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAlwf5g6_O8Ga9lrYEY8zJWx-9e2TaP_XDxurEPn8xuaz-jagbcAt2-eqHeBTewgio2KyFI1H7-158pVtbSXlvwIbJdA5VgIQxPW4VXFWZfCemhfrMri090AHepnLhAyEWr4BZTzWCJKd9gLIffwx5ZSb1jQAJuq8MDkLkclY9OmKXFK5zWVACzt3caMQA1OirtTjBf4Wj_LNmF1Hn-4oqnIE4CMKDaEUiKAOpo2XLUjgT7umKShNeMiYAOK7VcsqNgdh1zas45UO8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-md">
+<h3 class="font-body-md text-body-md text-white font-bold">Dispatch Hub</h3>
+</div>
+</div>
+<div class="rounded-3xl overflow-hidden relative group soft-shadow h-[284px]">
+<img alt="The Team" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A candid, warm photograph of a diverse team of food-tech professionals collaborating in a bright, modern office space adjacent to a kitchen. They are reviewing data on a sleek tablet, smiling and engaged. The lighting is natural and inviting, with warm cream walls and vibrant red branding elements visible in the background. The mood is innovative, collaborative, and deeply professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmaWbCV2QRXXo_lYXNI1eKrNS8ZYkSAu7Wll_axLTAKB0nPLTQkxzntTEByLRKrfALrWwW2MixK2sNC8zGrq9mfBsnm3vGiN3tbQ7VOO6FtSruI8pOiduX_Yu94KxsU8eChYg0lhZFYRRm7WxU9V9Vy5kb5Wfltn1QyXgEyY9Jqkt68lXGGaoM02KFKaLsRd6yfVXAEc5P6XvvFh8U8U2r7au4YcZ1vuQsrKoxG81HU0y8hGOmbC6gEBdTWSV8fcgVZj161zzIKBw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent flex items-end p-md">
+<h3 class="font-body-md text-body-md text-white font-bold">The Brains</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Milestones (Timeline) -->
+<section class="py-section-py px-lg bg-surface">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-xxl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Our Journey</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">Scaling quality across borders.</p>
+</div>
+<div class="relative max-w-3xl mx-auto">
+<!-- Vertical Line -->
+<div class="absolute left-[15px] md:left-1/2 top-0 bottom-0 w-[2px] bg-outline-variant md:-translate-x-1/2"></div>
+<!-- Timeline Items -->
+<div class="space-y-xl">
+<!-- Item 1 -->
+<div class="relative flex flex-col md:flex-row items-start md:justify-between group">
+<div class="absolute left-0 md:left-1/2 w-8 h-8 rounded-full bg-primary border-4 border-surface -translate-x-[15px] md:-translate-x-1/2 z-10 group-hover:scale-125 transition-transform duration-300"></div>
+<div class="ml-xl md:ml-0 md:w-[45%] md:text-right md:pr-xl pt-1">
+<span class="font-label-bold text-label-bold text-primary tracking-widest uppercase mb-xs block">2021</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">The Qatar Launch</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Opened our first flagship facility in Doha, launching three proprietary brands simultaneously.</p>
+</div>
+<div class="hidden md:block md:w-[45%]"></div>
+</div>
+<!-- Item 2 -->
+<div class="relative flex flex-col md:flex-row items-start md:justify-between group">
+<div class="absolute left-0 md:left-1/2 w-8 h-8 rounded-full bg-secondary border-4 border-surface -translate-x-[15px] md:-translate-x-1/2 z-10 group-hover:scale-125 transition-transform duration-300"></div>
+<div class="hidden md:block md:w-[45%]"></div>
+<div class="ml-xl md:ml-0 md:w-[45%] md:pl-xl pt-1">
+<span class="font-label-bold text-label-bold text-secondary tracking-widest uppercase mb-xs block">2022</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Tech Integration</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Deployed our custom operational software, reducing average prep-to-handover time by 30%.</p>
+</div>
+</div>
+<!-- Item 3 -->
+<div class="relative flex flex-col md:flex-row items-start md:justify-between group">
+<div class="absolute left-0 md:left-1/2 w-8 h-8 rounded-full bg-primary-container border-4 border-surface -translate-x-[15px] md:-translate-x-1/2 z-10 group-hover:scale-125 transition-transform duration-300"></div>
+<div class="ml-xl md:ml-0 md:w-[45%] md:text-right md:pr-xl pt-1">
+<span class="font-label-bold text-label-bold text-primary-container tracking-widest uppercase mb-xs block">2024</span>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">UAE Expansion</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Crossed borders to bring the Munch Cloud model to Dubai, establishing our regional footprint.</p>
+</div>
+<div class="hidden md:block md:w-[45%]"></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Final CTA -->
+<section class="py-section-py px-lg bg-surface-container text-center">
+<div class="max-w-3xl mx-auto">
+<span class="material-symbols-outlined text-[64px] text-primary mb-md">rocket_launch</span>
+<h2 class="font-display-lg text-display-lg text-on-surface mb-lg">Join the Next Chapter</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-xl">Whether you're craving an exceptional meal or looking for a lucrative franchise opportunity, there's a place for you in the cloud.</p>
+<div class="flex flex-col sm:flex-row gap-md justify-center">
+<button class="bg-primary text-on-primary font-label-bold text-label-bold px-xl py-md rounded-full hover:shadow-[0px_15px_40px_rgba(245,27,23,0.3)] transition-all duration-300 uppercase tracking-widest">
+                    Explore Brands
+                </button>
+<button class="border-2 border-primary text-primary font-label-bold text-label-bold px-xl py-md rounded-full hover:bg-primary/5 transition-colors uppercase tracking-widest">
+                    Partner With Us
+                </button>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full rounded-t-[40px] mt-xxl pt-xl pb-lg">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-xxl max-w-container-max mx-auto w-full mb-xl">
+<!-- Brand -->
+<div class="col-span-1">
+<a class="font-display-lg text-display-lg text-primary block mb-md uppercase tracking-tighter" href="#">
+                    Munch Cloud
+                </a>
+<p class="font-body-md text-body-md text-cream-warm/70 text-surface-variant mb-md">
+                    Redefining delivery through premium cloud kitchen concepts.
+                </p>
+<div class="flex gap-md">
+<a class="text-surface-variant hover:text-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined">link</span>
+</a>
+</div>
+</div>
+<!-- Links Column 1 -->
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-white uppercase tracking-widest mb-lg">Discover</h4>
+<ul class="space-y-md">
+<li><a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors text-surface-variant" href="#">Brand Story</a></li>
+<li><a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors text-surface-variant" href="#">Our Concepts</a></li>
+<li><a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors text-surface-variant" href="#">Insights Blog</a></li>
+</ul>
+</div>
+<!-- Links Column 2 -->
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-white uppercase tracking-widest mb-lg">Business</h4>
+<ul class="space-y-md">
+<li><a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors text-surface-variant" href="#">Tech Solutions</a></li>
+<li><a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors text-surface-variant" href="#">Partner With Us</a></li>
+</ul>
+</div>
+<!-- Links Column 3 -->
+<div class="col-span-1">
+<h4 class="font-label-bold text-label-bold text-white uppercase tracking-widest mb-lg">Support</h4>
+<ul class="space-y-md">
+<li><a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors text-surface-variant" href="#">Contact Support</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-surface-variant/10 px-xxl py-md max-w-container-max mx-auto w-full flex flex-col md:flex-row justify-between items-center gap-sm">
+<p class="font-caption text-caption text-surface-variant/50">
+                © 2024 Munch Cloud Culinary Concepts. All rights reserved.
+            </p>
+</div>
+</footer>
+</body></html>

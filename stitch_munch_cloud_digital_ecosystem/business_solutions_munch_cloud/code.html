@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Munch Cloud - Business Solutions</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#c00006",
+                        "secondary-fixed-dim": "#f1c045",
+                        "on-primary-fixed": "#410001",
+                        "surface-container": "#f4ede2",
+                        "secondary-container": "#fdcb4f",
+                        "on-primary-fixed-variant": "#930003",
+                        "outline-variant": "#e9bcb6",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1e1b15",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#eee7dd",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#fff8ef",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5d5c5b",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "surface-container-low": "#faf3e8",
+                        "on-tertiary-container": "#f7feff",
+                        "on-secondary-fixed": "#251a00",
+                        "on-surface-variant": "#5f3f3a",
+                        "tertiary-container": "#757474",
+                        "primary": "#bc0006",
+                        "on-surface": "#1e1b15",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e8e2d7",
+                        "surface-variant": "#e8e2d7",
+                        "inverse-on-surface": "#f7f0e5",
+                        "secondary": "#785a00",
+                        "primary-fixed": "#ffdad5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "surface": "#fff8ef",
+                        "on-secondary-container": "#725500",
+                        "inverse-surface": "#333029",
+                        "outline": "#946e69",
+                        "inverse-primary": "#ffb4a9",
+                        "tertiary-fixed": "#e5e2e1",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#e0d9cf",
+                        "secondary-fixed": "#ffdf9b",
+                        "primary-container": "#e90b0e",
+                        "background": "#fff8ef",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#5b4300"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px",
+                        "2xl": "1.5rem"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "xl": "40px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "xxl": "80px"
+                    },
+                    "fontFamily": {
+                        "caption": ["DM Sans"],
+                        "headline-lg": ["Sora"],
+                        "display-lg-mobile": ["Sora"],
+                        "label-bold": ["DM Sans"],
+                        "display-lg": ["Sora"],
+                        "body-lg": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "headline-md": ["Sora"]
+                    },
+                    "fontSize": {
+                        "caption": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+                        "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+                        "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "label-bold": ["14px", { "lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "700" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "800" }],
+                        "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+                        "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased min-h-screen flex flex-col">
+<!-- TopNavBar (Generated from JSON) -->
+<header class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl docked full-width top-0 sticky bg-transparent shadow-sm flex justify-between items-center w-full px-lg md:px-xxl py-md max-w-container-max mx-auto z-50">
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim">
+            Munch Cloud
+        </div>
+<nav class="hidden md:flex gap-lg">
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Our Brands</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Order Food</a>
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Business Solutions</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Franchise</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">About</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Insights</a>
+</nav>
+<div class="hidden md:flex items-center gap-md">
+<button class="font-label-bold text-label-bold text-primary border-2 border-primary rounded-full px-lg py-sm hover:bg-primary/5 transition-colors">Launch Your Brand</button>
+<button class="font-label-bold text-label-bold bg-primary text-on-primary rounded-full px-lg py-sm shadow-sm hover:shadow-md transition-shadow">Order Now</button>
+</div>
+<!-- Mobile Menu Button -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative bg-inverse-surface py-xxl overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Background" class="w-full h-full object-cover opacity-20" data-alt="A high-end commercial kitchen viewed from a slight angle. The lighting is dramatic and moody, with a dark near-black atmosphere pierced by warm, inviting task lights over stainless steel prep stations. The scene implies cutting-edge food technology and professional culinary operations. Subtle red accents appear in the equipment details, reinforcing a premium, high-energy modern aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZo1Xbvarn5ZOfjZYdezCVBBVftYcuTWcM_FlDMfmNAuL2dN6YFf24xZRRYEW7cf2L789R-TpRXp_82mCQexFPFWMeqgmGfjmES8IXfBtlX9FoWZ-F0N4B3kMfK0-XfBBKr5QLOiyx_-G1d8Kb8h-3gBcx2NthhNAkWKmZbW0szAehUURmNyYmAOEp1WX6CDbd52Fv_-KqwB_dvRydJBaceSYdNxIvPdsEGcIviEGKrHTrIpoS5nRNWA28cGLL--oYaqxuOKZFv0k"/>
+</div>
+<div class="max-w-container-max mx-auto px-lg md:px-xxl relative z-10 text-center">
+<!-- Breadcrumbs -->
+<nav class="mb-xl flex justify-center text-inverse-on-surface/70 font-caption text-caption gap-sm">
+<a class="hover:text-primary transition-colors" href="#">Home</a>
+<span>/</span>
+<span class="text-primary-fixed-dim">Business Solutions</span>
+</nav>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-lg max-w-4xl mx-auto">Build Your Food Business with Munch Cloud</h1>
+<p class="font-body-lg text-body-lg text-inverse-on-surface/90 mb-xl max-w-2xl mx-auto">Scale your culinary vision with our premium infrastructure, operational expertise, and market-ready solutions.</p>
+<div class="flex flex-col sm:flex-row gap-md justify-center">
+<button class="bg-primary text-on-primary font-label-bold text-label-bold py-md px-xl rounded-full shadow-[0px_10px_30px_rgba(245,27,23,0.2)] hover:shadow-[0px_15px_40px_rgba(245,27,23,0.3)] transition-all transform hover:-translate-y-1">
+                        Explore Solutions
+                    </button>
+<button class="bg-transparent border-2 border-primary-fixed-dim text-primary-fixed-dim font-label-bold text-label-bold py-md px-xl rounded-full hover:bg-primary-fixed-dim/10 transition-colors">
+                        Book a Consultation
+                    </button>
+</div>
+</div>
+</section>
+<!-- Solutions Bento Grid -->
+<section class="py-xxl bg-surface">
+<div class="max-w-container-max mx-auto px-lg md:px-xxl">
+<div class="text-center mb-xxl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Tailored Culinary Solutions</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">From concept to delivery, we provide the platform for your food business to thrive.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Card 1 (Large) -->
+<div class="md:col-span-2 bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0px_15px_40px_rgba(245,27,23,0.08)] transition-all group overflow-hidden relative">
+<div class="absolute top-lg right-lg bg-secondary-fixed-dim text-secondary font-caption text-caption px-sm py-xs rounded-full z-10">Best suited for: Entrepreneurs</div>
+<img alt="Virtual Food Brand" class="w-full h-64 object-cover rounded-xl mb-lg transform group-hover:scale-105 transition-transform duration-500" data-alt="A sleek, modern chef working on a tablet in a brightly lit, minimalist test kitchen. The setting is bright and professional with warm cream surfaces and subtle red branding details. The chef is reviewing digital orders, symbolizing a high-tech virtual food brand launch. The composition is clean, expansive, and highly polished." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI-AhstMARlvL36ERSPolq4YdjTGbQn0qeH7LZFWdR5Af4Qd2nD_lmb0kl3QYHDaOwlHFqNpAMRPpApdHyOwc_QlS1VstJMMOKiEKcMicLp9USz7GSoo9ppKNEqbTXgUOVSckM7bRDyCov3G8ZP5QBw8gowVWNMKWoVCVKsWDg1GXBB8OQ7sPBUIgGAdVy7UWNXpe3WxTqlAbMm_DpShoxOsW1J8yXxVf84cXbVKtZbS22AtPz5Qx4LPRLIgyxyz1zn5ZV5iMatnk"/>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Launch a Virtual Food Brand</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">Turn your culinary concept into a fully operational delivery-first brand in weeks, not months.</p>
+<button class="text-primary font-label-bold text-label-bold flex items-center gap-xs group-hover:gap-sm transition-all">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0px_15px_40px_rgba(245,27,23,0.08)] transition-all group overflow-hidden relative">
+<div class="absolute top-lg right-lg bg-surface-variant text-on-surface-variant font-caption text-caption px-sm py-xs rounded-full z-10">Best suited for: Scale-ups</div>
+<img alt="Cloud Kitchen" class="w-full h-48 object-cover rounded-xl mb-md transform group-hover:scale-105 transition-transform duration-500" data-alt="A highly organized, gleaming stainless steel cloud kitchen setup. Multiple cooking stations are visible, cleanly separated, indicating scale and efficiency. The lighting is bright and even, highlighting the cleanliness and modern infrastructure. Warm cream accents on the walls soften the industrial feel, keeping the mood premium and professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBOvZEWD-khi9obEsW4wMmUQK6o6Xj5_Yg6jlr_ZPhyRg8ConAtlnj-fozGZ3-S9GtGhsk-t7e8J19cerAHi1-32x9OYAJcdreIy3zwZm-ZT3i5lFbRThWfR5RViHklcjEYtISQSMAm1X4XY2bHZFqOzucuc44l-uWyVZZ-OGPL1p3EVXqofHjg4Qieb9HtbRUS3hQKO8U5G3_GURgk2VKFuKAx9F3TQ7r9VwVRUHocnZw7iIHRn3r7ckpYdh_Gr685t5gocprQAtg"/>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm text-xl">Cloud Kitchen Solutions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-md text-sm">Access premium, regulatory-compliant kitchen spaces designed for high-volume delivery.</p>
+<button class="text-primary font-label-bold text-label-bold flex items-center gap-xs group-hover:gap-sm transition-all mt-auto">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0px_15px_40px_rgba(245,27,23,0.08)] transition-all group overflow-hidden relative">
+<div class="absolute top-lg right-lg bg-surface-variant text-on-surface-variant font-caption text-caption px-sm py-xs rounded-full z-10">Best suited for: Established Brands</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm mt-md text-xl">Franchise Opportunities</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg text-sm">Expand your successful concept rapidly across the region with our proven franchise model.</p>
+<button class="text-primary font-label-bold text-label-bold flex items-center gap-xs group-hover:gap-sm transition-all mt-auto">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0px_15px_40px_rgba(245,27,23,0.08)] transition-all group overflow-hidden relative">
+<div class="absolute top-lg right-lg bg-surface-variant text-on-surface-variant font-caption text-caption px-sm py-xs rounded-full z-10">Best suited for: Investors</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm mt-md text-xl">Managed Partnership</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg text-sm">Invest in high-performing culinary concepts managed entirely by our expert operations team.</p>
+<button class="text-primary font-label-bold text-label-bold flex items-center gap-xs group-hover:gap-sm transition-all mt-auto">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
+</div>
+<!-- Card 5 -->
+<div class="bg-surface-container-lowest rounded-2xl p-lg shadow-[0px_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0px_15px_40px_rgba(245,27,23,0.08)] transition-all group overflow-hidden relative">
+<div class="absolute top-lg right-lg bg-surface-variant text-on-surface-variant font-caption text-caption px-sm py-xs rounded-full z-10">Best suited for: Global Brands</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm mt-md text-xl">Regional Market Expansion</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg text-sm">Enter the Middle Eastern market seamlessly with our local expertise and infrastructure.</p>
+<button class="text-primary font-label-bold text-label-bold flex items-center gap-xs group-hover:gap-sm transition-all mt-auto">Learn More <span class="material-symbols-outlined text-[18px]">arrow_forward</span></button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Generated from JSON) -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest full-width border-t border-outline-variant/20 grid grid-cols-1 md:grid-cols-4 gap-lg px-lg md:px-xxl py-xl max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-4 mb-lg">
+<div class="font-headline-lg text-headline-lg text-primary dark:text-primary mb-md">
+                Munch Cloud
+            </div>
+<p class="text-inverse-on-surface/70 font-caption text-caption">© 2024 Munch Cloud Culinary Concepts. Born in Qatar. Built for the World.</p>
+</div>
+<div class="flex flex-col gap-sm">
+<h4 class="font-label-bold text-label-bold text-on-primary mb-sm">Links</h4>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Explore</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Business</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Company</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">General Support</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Franchise Inquiry</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100 transition-opacity" href="#">Vendor Registration</a>
+</div>
+</footer>
+</body></html>

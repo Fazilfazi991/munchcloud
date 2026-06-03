@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>UAE Expansion - Munch Cloud</title>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;family=Sora:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Tailwind Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-tint": "#c00006",
+                        "secondary-fixed-dim": "#f1c045",
+                        "on-primary-fixed": "#410001",
+                        "surface-container": "#f4ede2",
+                        "secondary-container": "#fdcb4f",
+                        "on-primary-fixed-variant": "#930003",
+                        "outline-variant": "#e9bcb6",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1e1b15",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#eee7dd",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#fff8ef",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5d5c5b",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "surface-container-low": "#faf3e8",
+                        "on-tertiary-container": "#f7feff",
+                        "on-secondary-fixed": "#251a00",
+                        "on-surface-variant": "#5f3f3a",
+                        "tertiary-container": "#757474",
+                        "primary": "#bc0006",
+                        "on-surface": "#1e1b15",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e8e2d7",
+                        "surface-variant": "#e8e2d7",
+                        "inverse-on-surface": "#f7f0e5",
+                        "secondary": "#785a00",
+                        "primary-fixed": "#ffdad5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "surface": "#fff8ef",
+                        "on-secondary-container": "#725500",
+                        "inverse-surface": "#333029",
+                        "outline": "#946e69",
+                        "inverse-primary": "#ffb4a9",
+                        "tertiary-fixed": "#e5e2e1",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#e0d9cf",
+                        "secondary-fixed": "#ffdf9b",
+                        "primary-container": "#e90b0e",
+                        "background": "#fff8ef",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#5b4300"
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    spacing: {
+                        "md": "16px",
+                        "xl": "40px",
+                        "xs": "4px",
+                        "lg": "24px",
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "gutter": "24px",
+                        "xxl": "80px"
+                    },
+                    fontFamily: {
+                        "caption": ["DM Sans"],
+                        "headline-lg": ["Sora"],
+                        "display-lg-mobile": ["Sora"],
+                        "label-bold": ["DM Sans"],
+                        "display-lg": ["Sora"],
+                        "body-lg": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "headline-md": ["Sora"]
+                    },
+                    fontSize: {
+                        "caption": ["12px", { lineHeight: "16px", fontWeight: "500" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+                        "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "label-bold": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "700" }],
+                        "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .symbol-filled {
+            font-variation-settings: 'FILL' 1;
+        }
+        
+        /* Subtle curve dividers as per style guidance */
+        .curve-bottom {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            overflow: hidden;
+            line-height: 0;
+            transform: rotate(180deg);
+        }
+        .curve-bottom svg {
+            position: relative;
+            display: block;
+            width: calc(100% + 1.3px);
+            height: 40px;
+        }
+        .curve-bottom .shape-fill {
+            fill: #faf3e8; /* matches surface-container-low */
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-lg antialiased">
+<!-- TopNavBar Shared Component -->
+<header class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl docked full-width top-0 sticky shadow-sm z-50">
+<nav class="flex justify-between items-center w-full px-lg md:px-xxl py-md max-w-container-max mx-auto z-50">
+<!-- Brand Logo -->
+<div class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim cursor-pointer scale-95 active:scale-90 transition-transform">
+                Munch Cloud
+            </div>
+<!-- Navigation Links (Desktop) -->
+<div class="hidden md:flex items-center space-x-lg">
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Our Brands</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Order Food</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Business Solutions</a>
+<!-- Active Link: Franchise (maps to UAE Expansion/Partnerships context) -->
+<a class="font-body-md text-body-md text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary pb-xs hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Franchise</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">About</a>
+<a class="font-body-md text-body-md text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors" href="#">Insights</a>
+</div>
+<!-- Trailing Actions -->
+<div class="hidden lg:flex items-center space-x-md">
+<button class="font-label-bold text-label-bold px-lg py-sm rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-on-primary transition-colors scale-95 active:scale-90">
+                    Launch Your Brand
+                </button>
+<button class="font-label-bold text-label-bold px-lg py-sm rounded-full bg-primary text-on-primary hover:bg-primary-container hover:text-on-primary-container transition-colors scale-95 active:scale-90 shadow-sm">
+                    Order Now
+                </button>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface p-sm">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</nav>
+</header>
+<!-- Hero Section -->
+<section class="relative w-full h-[819px] min-h-[600px] flex items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="A premium, cinematic photograph showcasing the transition from the modern Doha skyline to the towering architecture of Dubai. The image is bathed in soft, high-key lighting characteristic of a warm light-mode aesthetic, with deep charcoal shadows and subtle golden-hour highlights reflecting off glass facades. The mood is ambitious and expansive, perfectly aligning with a sophisticated food-tech brand's regional expansion." class="w-full h-full object-cover object-center opacity-80" data-alt="A premium, cinematic photograph showcasing the transition from the modern Doha skyline to the towering architecture of Dubai. The image is bathed in soft, high-key lighting characteristic of a warm light-mode aesthetic, with deep charcoal shadows and subtle golden-hour highlights reflecting off glass facades. The mood is ambitious and expansive, perfectly aligning with a sophisticated food-tech brand's regional expansion." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCim_udSlZohRK1DeLXhfUdmA_ffId52iRoYQZgTKot2wP42l_GYGp5FoqbZcxcZOIge6byWEfS4UrM6IOf0GUa4AxuAzgR-ngP1yFOYZp2vGC_WyC1UZfHMvFVDM5_Jdp2cuGkpRyZHLBCFCMqqay10d8GFAnCe12sK50UySAVs5VmJwS39wUqjOfw6iVZAdf2RRjVH0Gk3-p-6uWKTIaNAKvJFBJZGWPLVkFM6ln4ZDs1Hqj-SHIV_dzQR3ak8-vnMrlN49WoeSA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-surface/60 to-surface/20"></div>
+</div>
+<div class="relative z-10 max-w-container-max mx-auto px-lg md:px-xxl text-center flex flex-col items-center">
+<span class="font-label-bold text-label-bold text-secondary-fixed-dim tracking-widest uppercase mb-sm">Strategic Growth</span>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-lg max-w-3xl leading-tight">
+                From Qatar to the <span class="text-primary">UAE</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto mb-xl">
+                Bringing our premium culinary concepts and high-energy food-tech ecosystem to a new frontier. Partner with us as we redefine dining in the United Arab Emirates.
+            </p>
+<div class="flex flex-col sm:flex-row gap-md">
+<a class="font-label-bold text-label-bold px-xl py-md rounded-full bg-primary text-on-primary hover:bg-primary-container transition-all shadow-[0_10px_30px_rgba(245,27,23,0.12)] hover:-translate-y-1" href="#register">
+                    Partner With Us
+                </a>
+</div>
+</div>
+<!-- Curved divider transitioning to the next section -->
+<div class="curve-bottom">
+<svg data-name="Layer 1" preserveaspectratio="none" viewbox="0 0 1200 120" xmlns="http://www.w3.org/2000/svg">
+<path class="shape-fill" d="M600,112.77C268.63,112.77,0,65.52,0,7.23V120H1200V7.23C1200,65.52,931.37,112.77,600,112.77Z"></path>
+</svg>
+</div>
+</section>
+<!-- Why the UAE (Bento Grid) -->
+<section class="py-xxl bg-surface-container-low w-full relative z-10">
+<div class="max-w-container-max mx-auto px-lg md:px-xxl">
+<div class="text-center mb-xl">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Why the UAE</h2>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-2xl mx-auto">A thriving culinary landscape primed for innovative, tech-driven food concepts.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg">
+<!-- Bento Card 1 -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-sm hover:shadow-[0_15px_40px_rgba(21,21,21,0.08)] transition-all duration-300 md:col-span-2 flex flex-col justify-between group">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center mb-md text-secondary-fixed-dim group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined symbol-filled">trending_up</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Unmatched Market Velocity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">The UAE boasts one of the highest food delivery adoption rates globally. Our optimized cloud infrastructure is perfectly positioned to capture and scale within this high-demand environment.</p>
+</div>
+</div>
+<!-- Bento Card 2 -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-sm hover:shadow-[0_15px_40px_rgba(21,21,21,0.08)] transition-all duration-300 flex flex-col justify-between group">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mb-md text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined symbol-filled">restaurant</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Premium Palate</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">A diverse demographic that values high-end, chef-curated experiences delivered with speed.</p>
+</div>
+</div>
+<!-- Bento Card 3 -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-sm hover:shadow-[0_15px_40px_rgba(21,21,21,0.08)] transition-all duration-300 flex flex-col justify-between group">
+<div class="w-12 h-12 rounded-full bg-tertiary-container/20 flex items-center justify-center mb-md text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined symbol-filled">hub</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Tech-Ready Ecosystem</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Seamless integration with regional aggregators and robust local logistics networks.</p>
+</div>
+</div>
+<!-- Bento Card 4 -->
+<div class="bg-surface-container-lowest rounded-xl p-lg shadow-sm hover:shadow-[0_15px_40px_rgba(21,21,21,0.08)] transition-all duration-300 md:col-span-2 flex flex-col justify-between group overflow-hidden relative">
+<div class="absolute right-0 top-0 w-1/2 h-full opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[200px] text-primary translate-x-1/4 -translate-y-1/4">map</span>
+</div>
+<div class="relative z-10">
+<div class="w-12 h-12 rounded-full bg-secondary-container/20 flex items-center justify-center mb-md text-secondary-fixed-dim group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined symbol-filled">location_city</span>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-sm">Strategic Locations</h3>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">Targeting prime commercial and residential hubs across Dubai and Abu Dhabi to ensure maximum radius coverage and rapid delivery times.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Expansion Map Section -->
+<section class="py-xxl bg-surface-dim w-full border-y border-outline-variant/30">
+<div class="max-w-container-max mx-auto px-lg md:px-xxl flex flex-col lg:flex-row items-center gap-xl">
+<div class="w-full lg:w-1/2">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-md">Mapping the Future</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">
+                    Our initial phase targets high-density premium zones, expanding outward to establish a dominant regional footprint.
+                </p>
+<ul class="space-y-md">
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-xs">check_circle</span>
+<div>
+<span class="font-label-bold text-label-bold text-on-surface block">Phase 1: Dubai Central</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Downtown, DIFC, and Marina hubs.</span>
+</div>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-secondary-fixed-dim mt-xs">schedule</span>
+<div>
+<span class="font-label-bold text-label-bold text-on-surface block">Phase 2: Abu Dhabi</span>
+<span class="font-body-md text-body-md text-on-surface-variant text-sm">Targeting Q4 expansion in the capital.</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="w-full lg:w-1/2 rounded-xl overflow-hidden shadow-[0_15px_40px_rgba(21,21,21,0.08)] bg-surface-container-lowest h-[400px] relative">
+<!-- Data-location map placeholder -->
+<div class="absolute inset-0 bg-surface-container flex items-center justify-center">
+<img alt="A stylized, minimalist map visualization of the United Arab Emirates, specifically focusing on Dubai and Abu Dhabi. The map uses a warm cream background with subtle charcoal geographic lines. Vibrant primary red markers indicate strategic expansion hubs, and delicate gold accents highlight key infrastructure routes. The aesthetic is clean, professional, and tailored for a modern corporate presentation." class="w-full h-full object-cover opacity-80 mix-blend-multiply" data-alt="A stylized, minimalist map visualization of the United Arab Emirates, specifically focusing on Dubai and Abu Dhabi. The map uses a warm cream background with subtle charcoal geographic lines. Vibrant primary red markers indicate strategic expansion hubs, and delicate gold accents highlight key infrastructure routes. The aesthetic is clean, professional, and tailored for a modern corporate presentation." data-location="UAE" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxBUdX60DuVq-lst8mcuL0hiXcJEZvnU76OE654Y4cxVK3mXyHpkAXz1pPk7UdSYOw3Vclznib7lD8Fw28LDH9R5YGdxc6tj6ybT4UmxAPE0PAYG1-WnGLtK16coXwAA_b_MsXe0ZE2Zz8-oCqDq2y2ehNrUcQnm3RWMdT3Vauam6ieiwihWMD4uMt_EwXNs8bBXvJPHaf93JPUXyQF42LQBqgdE8ZuKTurn_NhmIL75RUBJZG9uXkVi8tYEwRavYuKyVeVnVyayE"/>
+<div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+<div class="bg-surface/90 backdrop-blur-sm px-lg py-sm rounded-full border border-outline-variant shadow-sm flex items-center gap-sm">
+<span class="material-symbols-outlined text-primary">pin_drop</span>
+<span class="font-label-bold text-label-bold text-on-surface">Target Zones</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Partnership / Form Section (Dark Theme Accent) -->
+<section class="py-xxl bg-inverse-surface text-on-tertiary w-full" id="register">
+<div class="max-w-container-max mx-auto px-lg md:px-xxl grid grid-cols-1 lg:grid-cols-2 gap-xl">
+<!-- Left: Partnership Info -->
+<div class="flex flex-col justify-center">
+<span class="font-label-bold text-label-bold text-primary-fixed-dim uppercase tracking-wider mb-sm">Join the Network</span>
+<h2 class="font-headline-lg text-headline-lg text-surface mb-md">Business Solutions &amp; Franchise</h2>
+<p class="font-body-md text-body-md text-surface-variant/80 mb-lg max-w-md">
+                    Whether you're looking to invest in a proven high-yield franchise model or integrate your existing brand into our optimized cloud kitchens, we provide the tech and operational backbone for success in the UAE.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md mb-xl">
+<div class="bg-surface-variant/10 p-md rounded-lg border border-surface-variant/20 hover:border-primary-fixed-dim/50 transition-colors">
+<span class="material-symbols-outlined text-secondary-fixed-dim mb-sm">storefront</span>
+<h4 class="font-label-bold text-label-bold text-surface mb-xs">Master Franchise</h4>
+<p class="font-caption text-caption text-surface-variant/70">Exclusive rights for premium territories.</p>
+</div>
+<div class="bg-surface-variant/10 p-md rounded-lg border border-surface-variant/20 hover:border-primary-fixed-dim/50 transition-colors">
+<span class="material-symbols-outlined text-primary-fixed-dim mb-sm">cloud_sync</span>
+<h4 class="font-label-bold text-label-bold text-surface mb-xs">Cloud Integration</h4>
+<p class="font-caption text-caption text-surface-variant/70">Plug your brand into our infrastructure.</p>
+</div>
+</div>
+</div>
+<!-- Right: Registration Form -->
+<div class="bg-on-surface/50 backdrop-blur-md rounded-xl p-lg md:p-xl border border-surface-variant/10 shadow-[0_15px_40px_rgba(0,0,0,0.2)]">
+<h3 class="font-headline-md text-headline-md text-surface mb-lg">Register Your Interest</h3>
+<form class="space-y-md">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-md">
+<div>
+<label class="block font-caption text-caption text-surface-variant/80 mb-xs">First Name</label>
+<input class="w-full bg-inverse-surface border border-surface-variant/30 rounded-lg px-md py-sm text-surface focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow placeholder:text-surface-variant/40" placeholder="John" type="text"/>
+</div>
+<div>
+<label class="block font-caption text-caption text-surface-variant/80 mb-xs">Last Name</label>
+<input class="w-full bg-inverse-surface border border-surface-variant/30 rounded-lg px-md py-sm text-surface focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow placeholder:text-surface-variant/40" placeholder="Doe" type="text"/>
+</div>
+</div>
+<div>
+<label class="block font-caption text-caption text-surface-variant/80 mb-xs">Work Email</label>
+<input class="w-full bg-inverse-surface border border-surface-variant/30 rounded-lg px-md py-sm text-surface focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow placeholder:text-surface-variant/40" placeholder="john@company.com" type="email"/>
+</div>
+<div>
+<label class="block font-caption text-caption text-surface-variant/80 mb-xs">Interest Area</label>
+<select class="w-full bg-inverse-surface border border-surface-variant/30 rounded-lg px-md py-sm text-surface focus:ring-2 focus:ring-primary focus:border-transparent transition-shadow appearance-none">
+<option value="franchise">Franchise Opportunities</option>
+<option value="vendor">Vendor Registration</option>
+<option value="investment">Investment</option>
+</select>
+</div>
+<!-- Newsletter Toggle inline -->
+<div class="flex items-center gap-sm pt-sm">
+<input class="w-5 h-5 rounded border-surface-variant/30 bg-inverse-surface text-primary focus:ring-primary focus:ring-offset-inverse-surface cursor-pointer" id="newsletter" type="checkbox"/>
+<label class="font-caption text-caption text-surface-variant/80 cursor-pointer" for="newsletter">
+                            Subscribe to our UAE Expansion Newsletter for market insights.
+                        </label>
+</div>
+<button class="w-full font-label-bold text-label-bold py-md mt-md rounded-full bg-primary text-on-primary hover:bg-surface-tint transition-colors shadow-md active:scale-95" type="submit">
+                        Submit Inquiry
+                    </button>
+</form>
+</div>
+</div>
+</section>
+<!-- Footer Shared Component -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest full-width border-t border-outline-variant/20">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-lg md:px-xxl py-xl max-w-container-max mx-auto">
+<!-- Brand Column -->
+<div class="flex flex-col space-y-md">
+<div class="font-headline-lg text-headline-lg text-primary dark:text-primary opacity-80 hover:opacity-100 transition-opacity cursor-pointer">
+                    Munch Cloud
+                </div>
+<p class="font-body-md text-body-md text-surface-variant/70 dark:text-on-surface-variant/70 max-w-xs">
+                    © 2024 Munch Cloud Culinary Concepts. Born in Qatar. Built for the World.
+                </p>
+</div>
+<!-- Links Columns -->
+<div class="flex flex-col space-y-sm">
+<h4 class="font-headline-md text-headline-md text-surface dark:text-on-surface mb-xs">Discover</h4>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Explore</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Company</a>
+</div>
+<div class="flex flex-col space-y-sm">
+<h4 class="font-headline-md text-headline-md text-surface dark:text-on-surface mb-xs">Partner</h4>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Business</a>
+<!-- Active context link in footer -->
+<a class="font-label-bold text-label-bold text-primary dark:text-primary hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Franchise Inquiry</a>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">Vendor Registration</a>
+</div>
+<div class="flex flex-col space-y-sm">
+<h4 class="font-headline-md text-headline-md text-surface dark:text-on-surface mb-xs">Help</h4>
+<a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors opacity-80 hover:opacity-100" href="#">General Support</a>
+</div>
+</div>
+</footer>
+</body></html>

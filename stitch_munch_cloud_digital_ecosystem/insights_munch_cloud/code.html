@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Insights - Munch Cloud</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#5f3f3a",
+                      "on-tertiary-fixed-variant": "#474646",
+                      "on-secondary-fixed": "#251a00",
+                      "surface-variant": "#e8e2d7",
+                      "primary": "#bc0006",
+                      "surface-container": "#f4ede2",
+                      "secondary-container": "#fdcb4f",
+                      "surface-container-low": "#faf3e8",
+                      "primary-container": "#e90b0e",
+                      "inverse-primary": "#ffb4a9",
+                      "outline": "#946e69",
+                      "inverse-on-surface": "#f7f0e5",
+                      "on-primary-fixed": "#410001",
+                      "primary-fixed-dim": "#ffb4a9",
+                      "on-tertiary": "#ffffff",
+                      "on-error": "#ffffff",
+                      "on-tertiary-fixed": "#1c1b1b",
+                      "on-tertiary-container": "#f7feff",
+                      "surface": "#fff8ef",
+                      "outline-variant": "#e9bcb6",
+                      "on-secondary": "#ffffff",
+                      "on-background": "#1e1b15",
+                      "tertiary-fixed-dim": "#c8c6c5",
+                      "on-primary": "#ffffff",
+                      "tertiary": "#5d5c5b",
+                      "on-error-container": "#93000a",
+                      "surface-bright": "#fff8ef",
+                      "on-primary-container": "#fffbff",
+                      "surface-container-high": "#eee7dd",
+                      "surface-dim": "#e0d9cf",
+                      "error-container": "#ffdad6",
+                      "inverse-surface": "#333029",
+                      "background": "#fff8ef",
+                      "on-secondary-container": "#725500",
+                      "error": "#ba1a1a",
+                      "secondary": "#785a00",
+                      "surface-tint": "#c00006",
+                      "surface-container-lowest": "#ffffff",
+                      "primary-fixed": "#ffdad5",
+                      "tertiary-fixed": "#e5e2e1",
+                      "on-secondary-fixed-variant": "#5b4300",
+                      "secondary-fixed": "#ffdf9b",
+                      "on-surface": "#1e1b15",
+                      "surface-container-highest": "#e8e2d7",
+                      "tertiary-container": "#757474",
+                      "on-primary-fixed-variant": "#930003",
+                      "secondary-fixed-dim": "#f1c045"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "lg": "24px",
+                      "gutter": "24px",
+                      "xs": "4px",
+                      "md": "16px",
+                      "xxl": "80px",
+                      "sm": "8px",
+                      "xl": "40px",
+                      "container-max": "1280px"
+              },
+              "fontFamily": {
+                      "display-lg-mobile": [
+                              "Sora"
+                      ],
+                      "body-md": [
+                              "DM Sans"
+                      ],
+                      "body-lg": [
+                              "DM Sans"
+                      ],
+                      "headline-lg": [
+                              "Sora"
+                      ],
+                      "caption": [
+                              "DM Sans"
+                      ],
+                      "display-lg": [
+                              "Sora"
+                      ],
+                      "label-bold": [
+                              "DM Sans"
+                      ],
+                      "headline-md": [
+                              "Sora"
+                      ]
+              },
+              "fontSize": {
+                      "display-lg-mobile": [
+                              "36px",
+                              {
+                                      "lineHeight": "44px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "body-md": [
+                              "16px",
+                              {
+                                      "lineHeight": "24px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "body-lg": [
+                              "18px",
+                              {
+                                      "lineHeight": "28px",
+                                      "fontWeight": "400"
+                              }
+                      ],
+                      "headline-lg": [
+                              "32px",
+                              {
+                                      "lineHeight": "40px",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "caption": [
+                              "12px",
+                              {
+                                      "lineHeight": "16px",
+                                      "fontWeight": "500"
+                              }
+                      ],
+                      "display-lg": [
+                              "48px",
+                              {
+                                      "lineHeight": "56px",
+                                      "letterSpacing": "-0.02em",
+                                      "fontWeight": "800"
+                              }
+                      ],
+                      "label-bold": [
+                              "14px",
+                              {
+                                      "lineHeight": "20px",
+                                      "letterSpacing": "0.05em",
+                                      "fontWeight": "700"
+                              }
+                      ],
+                      "headline-md": [
+                              "24px",
+                              {
+                                      "lineHeight": "32px",
+                                      "fontWeight": "600"
+                              }
+                      ]
+              }
+      },
+          },
+        }
+      </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md min-h-screen flex flex-col">
+<!-- TopNavBar Shared Component -->
+<header class="bg-surface/80 dark:bg-surface-dim/80 backdrop-blur-xl fixed top-0 w-full z-50 bg-transparent shadow-sm">
+<div class="flex justify-between items-center px-lg py-md max-w-container-max mx-auto w-full">
+<div class="font-display-lg text-display-lg text-primary dark:text-primary-fixed-dim uppercase tracking-tighter">
+                Munch Cloud
+            </div>
+<nav class="hidden md:flex gap-lg font-body-md text-body-md">
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Brands</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">About Us</a>
+<a class="text-primary font-bold border-b-2 border-primary pb-1 hover:opacity-80 transition-opacity" href="#">Insights</a>
+<a class="text-on-surface-variant hover:text-primary transition-colors hover:opacity-80 transition-opacity" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-md">
+<button class="bg-primary text-on-primary font-label-bold px-lg py-sm rounded-full hover:opacity-80 transition-opacity focus:ring-2 focus:ring-primary focus:outline-none">
+                    Order Now
+                </button>
+<button class="text-on-surface-variant font-label-bold hover:text-primary transition-colors">
+                    EN/AR
+                </button>
+</div>
+</div>
+</header>
+<main class="flex-grow pt-[100px]">
+<!-- Hero Section -->
+<section class="px-lg md:px-xxl py-xxl max-w-container-max mx-auto text-center">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-surface mb-md">
+                Insights from the Future of Food
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                Discover the latest trends, strategies, and innovations shaping the culinary landscape in Qatar and beyond.
+            </p>
+</section>
+<!-- Filter Navigation -->
+<section class="px-lg md:px-xxl pb-xl max-w-container-max mx-auto overflow-x-auto">
+<div class="flex gap-sm min-w-max">
+<button class="px-md py-xs rounded-full bg-primary text-on-primary font-label-bold transition-colors">All</button>
+<button class="px-md py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label-bold transition-colors">Cloud Kitchens</button>
+<button class="px-md py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label-bold transition-colors">Food Business</button>
+<button class="px-md py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label-bold transition-colors">Franchise</button>
+<button class="px-md py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label-bold transition-colors">Qatar</button>
+<button class="px-md py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label-bold transition-colors">UAE Expansion</button>
+<button class="px-md py-xs rounded-full bg-surface-container-highest text-on-surface-variant hover:bg-primary-container hover:text-on-primary-container font-label-bold transition-colors">Company News</button>
+</div>
+</section>
+<!-- Bento Grid Articles -->
+<section class="px-lg md:px-xxl pb-xxl max-w-container-max mx-auto">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-lg auto-rows-[400px]">
+<!-- Featured Article (Spans 2 columns) -->
+<article class="md:col-span-2 rounded-[24px] overflow-hidden relative group bg-white shadow-[0_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0_15px_40px_rgba(245,27,23,0.12)] transition-shadow duration-300">
+<img alt="High-tech modern commercial kitchen interior with stainless steel appliances and dramatic lighting." class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A striking high-tech modern commercial kitchen interior featuring pristine stainless steel appliances and sleek countertops. The room is illuminated by bright, clean white lighting that creates a modern, professional aesthetic. The environment relies on a sophisticated palette of cool metallic tones and bright whites, punctuated by intense accents of vibrant red from digital displays. The mood is highly efficient yet technologically advanced." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmItnFf5AxqeuWH5JhHNzhIk3V5_tDp0Cxg_XLOPiKn0Fal5w7vwmMpwdlGehd3XYtz5oXd46LoIWyB0S0eVhFb0wIp7_w-TkiOfpyucfo3XeuTDLhghBKe4vQ0uKU0PXWwJ4KRkrNtEswAIUNjvopA3lb6U7jXXbObMqSW6QTke7bX6YvnT4zJT1p-87sfzsV6dkoTYU-hEKbVU4wx6DaM-5ib7bjFLwvIK_cBKvztdkwtnlZpuAQcSV1JvFOf7oCHvg9RSniF34"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full">
+<span class="inline-block bg-secondary-container text-on-secondary-container font-caption px-sm py-xs rounded-md mb-sm uppercase tracking-wider">Cloud Kitchens</span>
+<h2 class="font-headline-lg text-headline-lg text-white mb-sm">The Evolution of Delivery-First Dining in Doha</h2>
+<p class="font-body-md text-body-md text-surface-variant mb-md max-w-xl line-clamp-2">How Munch Cloud is redefining the culinary experience by merging high-end gastronomy with seamless logistics.</p>
+<a class="inline-flex items-center text-primary-fixed font-label-bold group-hover:text-white transition-colors" href="#">
+                            Read Article <span class="material-symbols-outlined ml-xs text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Standard Article -->
+<article class="rounded-[24px] overflow-hidden relative group bg-white shadow-[0_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0_15px_40px_rgba(245,27,23,0.12)] transition-shadow duration-300">
+<img alt="Gourmet dish presentation with intricate plating on a dark surface." class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A striking close-up of a gourmet dish featuring intricate plating on a sleek dark surface. The composition is illuminated by dramatic, high-contrast spotlighting that creates a premium, appetizing aesthetic. The food relies on a sophisticated palette of deep earthy tones and pristine whites, punctuated by intense accents of vibrant red garnish. The mood is sophisticated yet undeniably mouth-watering." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-Rilxkvat7jYgOED9dAgrz-0V1o1ApvTXQOEVfJyCK_WtR4bHCTvF7KZ7yiEjGM4TnDvgYqQIPD4pyPda8MhcY51gJ3Hb-LWmMJm1esGQ0pCxa-2gWDaereU6xMJ54QJTR30e8lj850Hspi-nxC-86OPEC1-WKJ-RWSRn2a1iilDHNGCnetUlgntXqRRi4MHouIDGI3w7DXTBON9ESdRQnbvCyDcofJKSN0Bm72JVVBXJIPl1I-qrHxCSA7B_PgTpvfv8udPtPKI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full">
+<span class="inline-block bg-secondary-container text-on-secondary-container font-caption px-sm py-xs rounded-md mb-sm uppercase tracking-wider">Food Business</span>
+<h3 class="font-headline-md text-headline-md text-white mb-sm line-clamp-2">Mastering the Art of Premium Packaging</h3>
+<a class="inline-flex items-center text-primary-fixed font-label-bold group-hover:text-white transition-colors" href="#">
+                            Read Article <span class="material-symbols-outlined ml-xs text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Standard Article -->
+<article class="rounded-[24px] overflow-hidden relative group bg-white shadow-[0_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0_15px_40px_rgba(245,27,23,0.12)] transition-shadow duration-300">
+<img alt="Business team analyzing data on tablets in a modern cafe setting." class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A striking view of a business team analyzing data on sleek tablets within a modern, sunlit cafe setting. The room is illuminated by high-key, natural daytime lighting that creates a bright, energetic light-mode aesthetic. The scene relies on a sophisticated palette of warm wood tones and pristine whites, punctuated by intense accents of vibrant red from digital interfaces. The mood is collaborative yet highly professional." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBmiDlENa_CXhIL6U_Rr6FdxmZelHXyEeyDSRzZw5DVDj2m3WFIMLKX3nBahDZ31dtyu49Wrg23cBklnri0SfdP4cdnPVYQDq2UhZM1f8Z5_4fNPeHHup4HZNve4yBd3laJ0XTeqVhmmRYkGxLWgfjh6SrzVtTniL91CNQfZq-okClWxYP7LWrcmMLIDvM45nXQ3mWRZgMrup2XVgInawJ0Ei9_GIhIcz7qkVN2bfc0RKdxMEMmACtSIMaM1yil_1_d_cZAi9P5TI"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full">
+<span class="inline-block bg-secondary-container text-on-secondary-container font-caption px-sm py-xs rounded-md mb-sm uppercase tracking-wider">Franchise</span>
+<h3 class="font-headline-md text-headline-md text-white mb-sm line-clamp-2">Scaling Concepts: The Data-Driven Approach</h3>
+<a class="inline-flex items-center text-primary-fixed font-label-bold group-hover:text-white transition-colors" href="#">
+                            Read Article <span class="material-symbols-outlined ml-xs text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Standard Article (Spans 2 columns on tablet/desktop to break the grid) -->
+<article class="md:col-span-2 rounded-[24px] overflow-hidden relative group bg-white shadow-[0_10px_30px_rgba(21,21,21,0.05)] hover:shadow-[0_15px_40px_rgba(245,27,23,0.12)] transition-shadow duration-300">
+<img alt="Modern city skyline of Doha at sunset." class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A striking view of the modern city skyline of Doha at twilight. The scene is illuminated by glowing, warm city lights that create a vibrant, dynamic aesthetic. The architecture relies on a sophisticated palette of deep twilight blues and golden ambers, punctuated by intense accents of vibrant red from distant neon signs. The mood is ambitious yet deeply rooted in urban energy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAZiwJt6qWt7cwCj05yTprMTlbQoRRnJUaG-Dua9Ho_ITFR3wtLBijJ_ng8FecOykONuxIpL3-8AnsVr_TiJkx2OiHLyHcrlUvUrvCc6FSqbLNUJrvsGtgwYTulTJFPMmiCQi3mUFtvqwgEEgXWmIVlcig0J9RYiwvTc_xXiDIPPwPjqBwZlW9b1XK6jrLH_PqiihyNany0BHDkW373ZS35XcSi4mXHMtFeCHzktYeuN_GhbLGYLiflKk3J5Xt6tqwBlRljs-PYjto"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-transparent"></div>
+<div class="absolute bottom-0 left-0 p-lg w-full">
+<span class="inline-block bg-secondary-container text-on-secondary-container font-caption px-sm py-xs rounded-md mb-sm uppercase tracking-wider">Qatar</span>
+<h2 class="font-headline-lg text-headline-lg text-white mb-sm">Navigating the Qatari F&amp;B Landscape in 2024</h2>
+<p class="font-body-md text-body-md text-surface-variant mb-md max-w-xl line-clamp-2">Key consumer insights and market trends driving the explosive growth of specialized culinary concepts.</p>
+<a class="inline-flex items-center text-primary-fixed font-label-bold group-hover:text-white transition-colors" href="#">
+                            Read Article <span class="material-symbols-outlined ml-xs text-[20px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+</section>
+<!-- Newsletter Section -->
+<section class="bg-inverse-surface dark:bg-surface-container-lowest text-white py-xl px-lg md:px-xxl relative overflow-hidden">
+<!-- Decorative elements -->
+<div class="absolute top-0 right-0 w-64 h-64 bg-primary rounded-full blur-[100px] opacity-20 transform translate-x-1/2 -translate-y-1/2"></div>
+<div class="max-w-container-max mx-auto text-center relative z-10">
+<h2 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg mb-sm">Join the Munch Cloud Club</h2>
+<p class="font-body-lg text-body-lg text-surface-variant max-w-2xl mx-auto mb-lg">Get exclusive industry insights, early access to new concepts, and partnership opportunities delivered to your inbox.</p>
+<form class="flex flex-col sm:flex-row gap-sm justify-center max-w-md mx-auto">
+<input class="bg-surface-container-highest/20 border border-outline-variant/30 text-white placeholder:text-surface-variant/50 rounded-full px-lg py-md focus:ring-2 focus:ring-primary focus:border-transparent outline-none flex-grow font-body-md" placeholder="Enter your email" type="email"/>
+<button class="bg-primary text-on-primary font-label-bold px-lg py-md rounded-full hover:opacity-80 transition-opacity whitespace-nowrap" type="submit">
+                         Subscribe
+                     </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full rounded-t-[40px] mt-xxl flat no shadows">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-xl px-xxl py-xl max-w-container-max mx-auto w-full">
+<div class="col-span-1 md:col-span-1">
+<div class="font-display-lg text-display-lg text-primary mb-md">
+                    Munch Cloud
+                </div>
+<p class="font-body-md text-body-md text-cream-warm/70">
+                    © 2024 Munch Cloud Culinary Concepts. All rights reserved.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-lg">
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors" href="#">Brand Story</a>
+<a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors" href="#">Our Concepts</a>
+</div>
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors" href="#">Tech Solutions</a>
+<a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors" href="#">Partner With Us</a>
+</div>
+<div class="flex flex-col gap-sm">
+<a class="font-body-md text-body-md text-white font-bold hover:text-primary-fixed transition-colors" href="#">Insights Blog</a>
+<a class="font-body-md text-body-md text-cream-warm/70 hover:text-white hover:text-primary-fixed transition-colors" href="#">Contact Support</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

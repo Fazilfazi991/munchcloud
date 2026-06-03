@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Launch Your Brand | Munch Cloud</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Sora:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-tint": "#c00006",
+                        "secondary-fixed-dim": "#f1c045",
+                        "on-primary-fixed": "#410001",
+                        "surface-container": "#f4ede2",
+                        "secondary-container": "#fdcb4f",
+                        "on-primary-fixed-variant": "#930003",
+                        "outline-variant": "#e9bcb6",
+                        "tertiary-fixed-dim": "#c8c6c5",
+                        "on-tertiary": "#ffffff",
+                        "on-background": "#1e1b15",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#eee7dd",
+                        "error": "#ba1a1a",
+                        "surface-bright": "#fff8ef",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#5d5c5b",
+                        "primary-fixed-dim": "#ffb4a9",
+                        "surface-container-low": "#faf3e8",
+                        "on-tertiary-container": "#f7feff",
+                        "on-secondary-fixed": "#251a00",
+                        "on-surface-variant": "#5f3f3a",
+                        "tertiary-container": "#757474",
+                        "primary": "#bc0006",
+                        "on-surface": "#1e1b15",
+                        "on-tertiary-fixed-variant": "#474646",
+                        "on-error-container": "#93000a",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-highest": "#e8e2d7",
+                        "surface-variant": "#e8e2d7",
+                        "inverse-on-surface": "#f7f0e5",
+                        "secondary": "#785a00",
+                        "primary-fixed": "#ffdad5",
+                        "on-tertiary-fixed": "#1c1b1b",
+                        "surface": "#fff8ef",
+                        "on-secondary-container": "#725500",
+                        "inverse-surface": "#333029",
+                        "outline": "#946e69",
+                        "inverse-primary": "#ffb4a9",
+                        "tertiary-fixed": "#e5e2e1",
+                        "error-container": "#ffdad6",
+                        "surface-dim": "#e0d9cf",
+                        "secondary-fixed": "#ffdf9b",
+                        "primary-container": "#e90b0e",
+                        "background": "#fff8ef",
+                        "on-primary-container": "#fffbff",
+                        "on-secondary-fixed-variant": "#5b4300"
+                    },
+                    borderRadius: {
+                        DEFAULT: "0.25rem",
+                        lg: "0.5rem",
+                        xl: "0.75rem",
+                        full: "9999px",
+                        "2xl": "1.5rem"
+                    },
+                    spacing: {
+                        md: "16px",
+                        xl: "40px",
+                        xs: "4px",
+                        lg: "24px",
+                        sm: "8px",
+                        "container-max": "1280px",
+                        gutter: "24px",
+                        xxl: "80px"
+                    },
+                    fontFamily: {
+                        caption: ["DM Sans"],
+                        "headline-lg": ["Sora"],
+                        "display-lg-mobile": ["Sora"],
+                        "label-bold": ["DM Sans"],
+                        "display-lg": ["Sora"],
+                        "body-lg": ["DM Sans"],
+                        "body-md": ["DM Sans"],
+                        "headline-md": ["Sora"]
+                    },
+                    fontSize: {
+                        caption: ["12px", { lineHeight: "16px", fontWeight: "500" }],
+                        "headline-lg": ["32px", { lineHeight: "40px", fontWeight: "700" }],
+                        "display-lg-mobile": ["36px", { lineHeight: "44px", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "label-bold": ["14px", { lineHeight: "20px", letterSpacing: "0.05em", fontWeight: "700" }],
+                        "display-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "800" }],
+                        "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+                        "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+                        "headline-md": ["24px", { lineHeight: "32px", fontWeight: "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined.fill {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md antialiased overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-xl docked full-width top-0 sticky bg-transparent shadow-sm flex justify-between items-center w-full px-lg md:px-xxl py-md max-w-container-max mx-auto z-50">
+<a class="font-headline-md text-headline-md font-bold text-primary dark:text-primary-fixed-dim scale-95 active:scale-90 transition-transform" href="#">
+            Munch Cloud
+        </a>
+<div class="hidden md:flex items-center space-x-lg font-body-md text-body-md">
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Our Brands</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Order Food</a>
+<a class="text-primary dark:text-primary-fixed-dim font-bold border-b-2 border-primary hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Business Solutions</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Franchise</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">About</a>
+<a class="text-on-surface dark:text-inverse-on-surface hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 active:scale-90 transition-transform" href="#">Insights</a>
+</div>
+<div class="hidden md:flex items-center space-x-md">
+<button class="font-label-bold text-label-bold px-lg py-sm rounded-full border-2 border-primary text-primary hover:bg-primary hover:text-on-primary transition-colors">Launch Your Brand</button>
+<button class="font-label-bold text-label-bold px-lg py-sm rounded-full bg-primary text-on-primary hover:opacity-90 transition-opacity shadow-[0_10px_30px_rgba(245,27,23,0.2)]">Order Now</button>
+</div>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-[32px]">menu</span>
+</button>
+</nav>
+<!-- Hero Section -->
+<section class="relative pt-xxl pb-xxl lg:pt-[120px] lg:pb-[160px] px-lg md:px-xxl overflow-hidden">
+<div class="max-w-container-max mx-auto grid lg:grid-cols-2 gap-xl items-center">
+<div class="relative z-10 space-y-lg">
+<span class="inline-block py-xs px-md rounded-full bg-secondary-container/20 text-secondary font-label-bold text-label-bold tracking-wider uppercase">Business Solutions</span>
+<h1 class="font-display-lg text-display-lg text-on-surface">
+                    Launch Your Own Food Brand Without Building a Restaurant
+                </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-xl">
+                    Munch Cloud provides the kitchen, the technology, and the delivery network. You provide the vision. Turn your culinary concept into a profitable reality in weeks, not years.
+                </p>
+<div class="pt-md flex flex-col sm:flex-row gap-md">
+<a class="inline-flex justify-center items-center px-xl py-md rounded-full bg-primary text-on-primary font-label-bold text-label-bold shadow-[0_15px_40px_rgba(245,27,23,0.25)] hover:shadow-[0_20px_50px_rgba(245,27,23,0.35)] hover:-translate-y-1 transition-all duration-300" href="#application-form">
+                        Start Your Application
+                    </a>
+<a class="inline-flex justify-center items-center px-xl py-md rounded-full border-2 border-outline text-on-surface font-label-bold text-label-bold hover:border-primary hover:text-primary transition-colors" href="#how-it-works">
+                        See How It Works
+                    </a>
+</div>
+</div>
+<div class="relative z-10 lg:h-[600px] flex justify-center lg:justify-end">
+<div class="relative w-full max-w-md h-full min-h-[400px] rounded-[32px] overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.1)]">
+<img alt="Culinary concept board" class="absolute inset-0 w-full h-full object-cover" data-alt="A dynamic, high-energy overhead shot of a modern culinary workstation. Scattered across a pristine white marble surface are vibrant, fresh ingredients like bright red chilies, deep green basil, and golden saffron. Interspersed are sleek digital tablets displaying food delivery app analytics and concept mood boards. The lighting is bright, high-key studio lighting with soft shadows, creating a premium, appetizing, and tech-forward atmosphere. The color palette emphasizes warm creams, bright whites, and striking primary reds." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDniaUJmTJWVolizKzcqaBFbhX6zCTzDEfl-mFzT-GeKuMfkqzJt39mbfoYYsvOUtNkLtpe7bVd2570dKAPAbVLp9qFCXXwzwW8WYuc1BH1MjdcSmKlFQm1R3qukmZQsRDAcBY-G4rZCNJ9O1junsFZfZCT9Mj5I1SsHjmpW2ZMVwfh7oHNWSSa0kUekXZj7ra3bIK3xBzmaax9ww4cQigB12uhNI0CrCGQniz_ifjpI3mzE2T9O5M5wzjhdmkTlAo64FTG-RizS1M"/>
+<!-- Floating UI Element -->
+<div class="absolute bottom-lg right-lg lg:-left-xl lg:right-auto lg:bottom-1/4 bg-surface-container-lowest/90 backdrop-blur-md p-md rounded-2xl shadow-[0_15px_40px_rgba(0,0,0,0.15)] flex items-center gap-md transform rotate-2 animate-pulse">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined fill">check_circle</span>
+</div>
+<div>
+<p class="font-label-bold text-label-bold text-on-surface">New Order Received</p>
+<p class="font-caption text-caption text-on-surface-variant">+$42.50 via Munch App</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative Background Blob -->
+<div class="absolute top-0 right-0 -translate-y-1/4 translate-x-1/4 w-[800px] h-[800px] bg-primary-fixed rounded-full mix-blend-multiply filter blur-[120px] opacity-40 -z-10 pointer-events-none"></div>
+</section>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest full-width border-t border-outline-variant/20 flat no shadows opacity-80 hover:opacity-100 transition-opacity">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-lg px-lg md:px-xxl py-xl max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-1 space-y-md">
+<div class="font-headline-lg text-headline-lg text-primary dark:text-primary">Munch Cloud</div>
+<p class="font-body-md text-body-md text-surface-variant/70 dark:text-on-surface-variant/70">
+                    Empowering culinary creators with scalable infrastructure and innovative technology.
+                </p>
+</div>
+<div class="col-span-1 md:col-span-3 grid grid-cols-2 md:grid-cols-3 gap-lg">
+<div class="space-y-md">
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest">Discover</h4>
+<ul class="space-y-sm">
+<li><a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors" href="#">Explore</a></li>
+<li><a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors" href="#">Business</a></li>
+</ul>
+</div>
+<div class="space-y-md">
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest">Corporate</h4>
+<ul class="space-y-sm">
+<li><a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors" href="#">Company</a></li>
+<li><a class="font-label-bold text-label-bold text-primary dark:text-primary hover:text-secondary-container dark:hover:text-secondary transition-colors" href="#">Franchise Inquiry</a></li>
+</ul>
+</div>
+<div class="space-y-md">
+<h4 class="font-headline-md text-headline-md text-surface-container-lowest">Support</h4>
+<ul class="space-y-sm">
+<li><a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors" href="#">General Support</a></li>
+<li><a class="font-label-bold text-label-bold text-surface-variant/70 dark:text-on-surface-variant/70 hover:text-secondary-container dark:hover:text-secondary transition-colors" href="#">Vendor Registration</a></li>
+</ul>
+</div>
+</div>
+</div>
+<div class="border-t border-outline-variant/10 mt-lg">
+<div class="px-lg md:px-xxl py-md max-w-container-max mx-auto text-center font-caption text-caption text-surface-variant/50">
+                © 2024 Munch Cloud Culinary Concepts. Born in Qatar. Built for the World.
+            </div>
+</div>
+</footer>
+</body></html>
