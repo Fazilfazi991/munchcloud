@@ -13,6 +13,7 @@ export type Brand = {
   shortDescription: string;
   description: string;
   logo: string;
+  logoImage?: string;
   heroImage: string;
   accentColor: string;
   secondaryColor: string;

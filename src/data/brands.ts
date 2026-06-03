@@ -10,6 +10,7 @@ export const brands: Brand[] = [
     description:
       "A premium chicken concept focused on crispy sandwiches, loaded fries, and bold sauces prepared for reliable delivery across Doha.",
     logo: "Placeholder logo: Mr. Cluck's",
+    logoImage: "/brand-logos/mr-clucks.png",
     heroImage: images.chicken,
     accentColor: "#F51B17",
     secondaryColor: "#F6C449",
@@ -57,6 +58,7 @@ export const brands: Brand[] = [
     description:
       "Farfalle brings Italian comfort food into the cloud-kitchen model with pasta-led menus and classic flavour profiles.",
     logo: "Placeholder logo: Farfalle",
+    logoImage: "/brand-logos/farfalle.png",
     heroImage: images.pasta,
     accentColor: "#C91512",
     secondaryColor: "#FFF8ED",
@@ -79,6 +81,7 @@ export const brands: Brand[] = [
     description:
       "A burger and bites brand shaped for high-throughput delivery without losing indulgent, premium fast-casual character.",
     logo: "Placeholder logo: Subculture",
+    logoImage: "/brand-logos/subculture.png",
     heroImage: images.burger,
     accentColor: "#151515",
     secondaryColor: "#F51B17",
@@ -101,6 +104,7 @@ export const brands: Brand[] = [
     description:
       "Hanoi focuses on vibrant Pan Asian comfort food, balancing street-food energy with cloud-kitchen consistency.",
     logo: "Placeholder logo: Hanoi",
+    logoImage: "/brand-logos/hanoi.png",
     heroImage: images.noodles,
     accentColor: "#F51B17",
     secondaryColor: "#F6C449",
@@ -123,6 +127,7 @@ export const brands: Brand[] = [
     description:
       "Granary is an artisanal deli-style concept designed around sandwiches, fresh bread, and easy repeat ordering.",
     logo: "Placeholder logo: Granary",
+    logoImage: "/brand-logos/granary.png",
     heroImage: images.sandwich,
     accentColor: "#292929",
     secondaryColor: "#F6C449",

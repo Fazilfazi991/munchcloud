@@ -26,8 +26,14 @@ export function FoodBrandCard({ brand, compact = false }: { brand: Brand; compac
       <div className="flex flex-1 flex-col p-6">
         <div className="mb-3 flex items-start justify-between gap-4">
           <div>
+            {brand.logoImage ? (
+              <div className="relative mb-4 h-16 w-40">
+                <Image src={brand.logoImage} alt={`${brand.name} logo`} fill sizes="160px" className="object-contain object-left" />
+              </div>
+            ) : (
+              <p className="mb-3 text-sm font-bold text-muted">{brand.logo}</p>
+            )}
             <h3 className="font-[var(--font-heading)] text-2xl font-extrabold leading-tight">{brand.name}</h3>
-            <p className="mt-1 text-sm font-bold text-muted">{brand.logo}</p>
           </div>
           <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary">
             <ChefHat className="h-5 w-5" aria-hidden />

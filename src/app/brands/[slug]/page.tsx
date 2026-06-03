@@ -40,7 +40,13 @@ export default function BrandDetailPage({ params }: { params: { slug: string } }
             ) : null}
           </div>
           <div>
-            <p className="text-sm font-extrabold uppercase tracking-[0.14em]" style={{ color: brand.accentColor }}>{brand.logo}</p>
+            {brand.logoImage ? (
+              <div className="relative h-28 w-full max-w-sm">
+                <Image src={brand.logoImage} alt={`${brand.name} logo`} fill sizes="(max-width: 768px) 320px, 384px" className="object-contain object-left" />
+              </div>
+            ) : (
+              <p className="text-sm font-extrabold uppercase tracking-[0.14em]" style={{ color: brand.accentColor }}>{brand.logo}</p>
+            )}
             <h2 className="mt-4 font-[var(--font-heading)] text-4xl font-extrabold">Delivery-first flavour, built for Doha.</h2>
             <p className="mt-5 text-lg leading-8 text-muted">{brand.description}</p>
             <div className="mt-6 flex flex-wrap gap-3">
